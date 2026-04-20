@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.JobsItemClickListener" />
+
+        <variable
+            name="jobsListItem"
+            type="com.au.formpanda.feature.home.presentation.model.JobsListResponse" />
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_jobs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/_7sdp"
+        android:background="@drawable/white_rounded_bg"
+        android:onClick="@{(v)->clickListener.onItemClick(v,jobsListItem.jobId,jobsListItem.fullName,jobsListItem.location,jobsListItem.jobTypeId,jobsListItem.systemSize,jobsListItem.jobVisitId,jobsListItem.visitStatusId,jobsListItem.jobTypeName)}"
+        android:paddingTop="@dimen/_5sdp"
+        android:paddingBottom="@dimen/_10sdp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_job"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:drawablePadding="@dimen/_7sdp"
+            android:gravity="center_vertical"
+            android:src="@drawable/ic_job_id_circle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.6"
+            tools:text="@string/e_8640654" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_job_id_title"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:gravity="center_vertical"
+            android:text='@{jobsListItem.jobTypeName + "_" + String.valueOf(jobsListItem.jobId)}'
+            android:textColor="@color/primary"
+            app:layout_constraintStart_toEndOf="@+id/img_job"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.6"
+            tools:text="@string/e_8640654" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_retailer"
+            style="@style/Text_Normal_9sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text='@{jobsListItem.companyName}'
+            android:textColor="@color/grey_8c8"
+            app:layout_constraintStart_toStartOf="@+id/tv_job_id_title"
+            app:layout_constraintTop_toBottomOf="@+id/tv_job_id_title"
+            tools:text="FORM PANDA PVT LTD" />
+
+        <View
+            android:id="@+id/job_separator"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginHorizontal="@dimen/_minus16sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:background="@drawable/horizontal_line"
+            app:layout_constraintTop_toBottomOf="@+id/tv_retailer" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:imageviewVisibility="@{jobsListItem.fullName.trim()}"
+            android:src="@drawable/ic_owner_name"
+            android:layout_marginStart="@dimen/_2sdp"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/img_job"
+            app:layout_constraintTop_toBottomOf="@+id/job_separator"
+            tools:visibility="visible" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_name"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:gravity="center_vertical"
+            android:text="@{jobsListItem.fullName.trim()}"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintEnd_toStartOf="@+id/tv_visit_Status"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/img_job"
+            app:layout_constraintTop_toBottomOf="@+id/job_separator"
+            app:layout_constraintWidth_percent="0.55"
+            tools:text="John Doe"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_company"
+            style="@style/Text_Normal_9sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:text="@{jobsListItem.organizationName}"
+            android:textviewVisibilityInvisible="@{jobsListItem.organizationName}"
+            app:layout_constraintEnd_toEndOf="@+id/tv_name"
+            app:layout_constraintStart_toStartOf="@id/tv_name"
+            app:layout_constraintTop_toBottomOf="@+id/tv_name"
+            tools:text="@string/my_company_name_pty_ltd"
+            tools:visibility="visible" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_abn"
+            style="@style/Text_Normal_9sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@{jobsListItem.abnNumber}"
+            android:textviewVisibilityInvisible="@{jobsListItem.companyAbn}"
+            app:layout_constraintStart_toStartOf="@id/tv_name"
+            app:layout_constraintTop_toBottomOf="@+id/tv_company"
+            tools:text="@string/abn_3289238402"
+            tools:visibility="visible" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_visit_Status"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_14sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:backgroundTint="@color/white"
+            android:drawableStart="@drawable/ic_status"
+            android:drawablePadding="@dimen/_2sdp"
+            android:gravity="center_vertical"
+            android:text="@{jobsListItem.jobVisitStatus}"
+            android:textColor="@color/primary"
+            app:finalisedColor="@{@color/green}"
+            app:isDatInQueueColor="@{jobsListItem.sync}"
+            app:jobStatusId="@{jobsListItem.visitStatusId}"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.34"
+            app:layout_constraintStart_toEndOf="@+id/tv_company"
+            app:layout_constraintTop_toTopOf="@+id/tv_name"
+            app:newColor="@{@color/primary}"
+            tools:text="@string/Finalized" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_visit_id"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:drawableStart="@drawable/ic_visit_id"
+            android:drawablePadding="@dimen/_2sdp"
+            android:gravity="center_vertical"
+            android:text="@{String.valueOf(jobsListItem.jobVisitId)}"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_visit_Status"
+            app:layout_constraintTop_toBottomOf="@+id/tv_visit_Status"
+            tools:text="123456" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_date_title"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginEnd="@dimen/_4sdp"
+            android:drawableStart="@drawable/ic_schedule_time"
+            android:drawablePadding="@dimen/_2sdp"
+            android:gravity="center_vertical"
+            android:text="@{jobsListItem.dateTime}"
+            android:textviewVisibilityInvisible="@{jobsListItem.dateTime}"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/tv_visit_id"
+            app:layout_constraintTop_toBottomOf="@+id/tv_visit_id"
+            tools:text="@string/nov_20_11_30pm" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_loc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:imageviewVisibility="@{jobsListItem.location}"
+            android:src="@drawable/ic_location_min"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@id/img_name"
+            app:layout_constraintTop_toBottomOf="@+id/tv_abn" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvLocation"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_4sdp"
+            android:text="@{jobsListItem.location}"
+            android:layout_marginTop="@dimen/_1sdp"
+            android:textviewVisibilityInvisible="@{jobsListItem.location}"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintEnd_toStartOf="@+id/tv_date_title"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@id/img_loc"
+            app:layout_constraintTop_toTopOf="@+id/img_loc"
+            app:layout_constraintWidth_percent="0.5"
+            app:openGoogleMapsForNavigation="@{jobsListItem.location}"
+            tools:text="address" />
+
+
+        <View
+            android:id="@+id/bottom_separator"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:background="@drawable/horizontal_doted_line"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLocation"
+            app:layout_constraintVertical_bias="0.26" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/left_curve"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_minus20sdp"
+            android:background="@drawable/cut_side_left"
+            app:layout_constraintBottom_toBottomOf="@id/bottom_separator"
+            app:layout_constraintStart_toStartOf="@id/bottom_separator"
+            app:layout_constraintTop_toTopOf="@id/bottom_separator" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/right_curve"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_minus20sdp"
+            android:background="@drawable/cut_side_left"
+            app:layout_constraintBottom_toBottomOf="@id/bottom_separator"
+            app:layout_constraintEnd_toEndOf="@id/bottom_separator"
+            app:layout_constraintTop_toTopOf="@id/bottom_separator" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/tv_overview"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_28sdp"
+            android:layout_marginVertical="@dimen/_12sdp"
+            android:background="@drawable/ic_details_btn"
+            android:onClick="@{(v)->clickListener.onItemClick(v,jobsListItem.jobId,jobsListItem.fullName,jobsListItem.location,jobsListItem.jobTypeId,jobsListItem.systemSize,jobsListItem.jobVisitId,jobsListItem.visitStatusId,jobsListItem.jobTypeName)}"
+            app:layout_constraintEnd_toEndOf="@id/bottom_separator"
+            app:layout_constraintEnd_toStartOf="@+id/tv_requirements"
+            app:layout_constraintStart_toStartOf="@id/bottom_separator"
+            app:layout_constraintTop_toBottomOf="@+id/bottom_separator"
+            app:layout_constraintWidth_percent="0.28" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/tv_docs"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/ic_docs_btn"
+            android:onClick="@{(v)->clickListener.onItemClick(v,jobsListItem.jobId,jobsListItem.fullName,jobsListItem.location,jobsListItem.jobTypeId,jobsListItem.systemSize,jobsListItem.jobVisitId,jobsListItem.visitStatusId,jobsListItem.jobTypeName)}"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_overview"
+            app:layout_constraintEnd_toStartOf="@+id/tv_requirements"
+            app:layout_constraintStart_toEndOf="@+id/tv_overview"
+            app:layout_constraintTop_toTopOf="@+id/tv_overview" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/tv_requirements"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_28sdp"
+            android:background="@drawable/requirements_btn"
+            android:onClick="@{(v)->clickListener.onItemClick(v,jobsListItem.jobId,jobsListItem.fullName,jobsListItem.location,jobsListItem.jobTypeId,jobsListItem.systemSize,jobsListItem.jobVisitId,jobsListItem.visitStatusId,jobsListItem.jobTypeName)}"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_docs"
+            app:layout_constraintEnd_toStartOf="@+id/tv_resources"
+            app:layout_constraintStart_toEndOf="@+id/tv_docs"
+            app:layout_constraintTop_toTopOf="@+id/tv_docs"
+            app:layout_constraintWidth_percent="0.33" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/tv_resources"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_28sdp"
+            android:background="@drawable/ic_ref_btn"
+            android:onClick="@{(v)->clickListener.onItemClick(v,jobsListItem.jobId,jobsListItem.fullName,jobsListItem.location,jobsListItem.jobTypeId,jobsListItem.systemSize,jobsListItem.jobVisitId,jobsListItem.visitStatusId,jobsListItem.jobTypeName)}"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_requirements"
+            app:layout_constraintEnd_toEndOf="@id/bottom_separator"
+            app:layout_constraintStart_toEndOf="@+id/tv_requirements"
+            app:layout_constraintTop_toTopOf="@+id/tv_requirements"
+            app:layout_constraintWidth_percent="0.28" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

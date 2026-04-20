@@ -1,0 +1,18 @@
+<!--
+  ~ Copyright (c) Qasim Abbasi 2025.
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/_12sdp"
+    android:height="@dimen/_12sdp"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+  <path
+      android:pathData="M9,9m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"
+      android:fillColor="#D3D3D3"/>
+  <path
+      android:pathData="M5,9H13"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#030303"/>
+</vector>

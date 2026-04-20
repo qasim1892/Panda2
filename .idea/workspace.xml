@@ -1,0 +1,1362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidLayouts">
+    <shared>
+      <config />
+    </shared>
+    <layouts>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/about_location_alert.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/account_type_fields.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_main.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_scanner.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_starter.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/add_layout.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/barcode_photo_alert_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/bottom_sheet_barcode.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/bottomsheet_add_reference.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/bottomsheet_location.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/bottomsheet_signature.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/calendar_day_legend_container.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/calendar_day_legend_text.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/content_home.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_alert_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_dot_text.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_edittext.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_filterspinner_item.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_otp_view.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_preferences.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_shimmer.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/custom_textview.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_active_devices.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_ces_signature.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/dialog_input.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_barcode_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_camera.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_camera_or_gallery_bottom_sheet.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_ces.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_chat.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_current_reqs.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_date_range_picker.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_deleted_checklist.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_filter_dashboard.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_forgot_password.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_get_signature_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_home.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_image_or_pdf_bottom_sheet.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_job.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_job_detail.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_license.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_login.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_notification.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_notification_details.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_otp_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_pdf_viewer.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_profile.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_profile_selfie.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_req_barcode_photos_host.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_req_photos_host.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs_active_barcode_photos.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs_active_photos.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs_barcode.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs_deleted_barcode_photos.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs_deleted_photos.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_reqs_selfie.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_resource.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_selected_document.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_selfie_anim.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_signature_and_details.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_signature_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_signup.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_starter.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_support.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_terms_and_condition.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_verification.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/fragment_webview.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/header_profile.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/header_secondary.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/horizontal_divider.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_action_buttons.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_bottom_visit_photo.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_calendar_item.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_checklist_item.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_checklist_stepper.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_date_range.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_electrical_license.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_home_calendar.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_image_viewer.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_item_resource.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_notifications_item.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_owner_detail.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_pie_chart.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_progress_bar.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_reference_bottom.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_reqs_barcode.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_reseller_details.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_search.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_search_filter_popup.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_search_location.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_search_places.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_send_close_buttons.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_send_signature.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_sidebar_help_center.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_sidebar_profile.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_signature_details.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_starter_slider.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_status_spinner.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_sync_progress_bar.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_vertical_stepper.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/layout_visit_photo.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/list_item_search_suggestion.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/location_alert_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/nav_header_side_bar.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/photo_confirmatio_dialog.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/progressbar.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/requirements_option_buttons.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/shimmer_placeholder.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/sign_here_layout.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/signup_header.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/signup_spinner_item.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/spinner_item.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/user_fields.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/visit_barcode_header.xml">
+        <config>
+          <theme>@style/Theme.formPanda</theme>
+        </config>
+      </layout>
+    </layouts>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="12cfa48d-ae9a-4f59-a391-27d8b86932e6" name="Changes" comment="selfie poupup update and vibration added">
+      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/libs.versions.toml" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/libs.versions.toml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[LocalEmulator::path=C:\Users\QasimAbbasi\.android\avd\Pixel_4a.avd]" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="form-panda-android" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="resourceFile" />
+        <option value="valueResourceFile" />
+        <option value="Kotlin Class" />
+      </list>
+    </option>
+  </component>
+  <component name="GenerateSignedApkSettings">
+    <option name="KEY_STORE_PATH" value="D:\form-panda-stc-android\formpanda_keystore.jks" />
+    <option name="KEY_ALIAS" value="formpanda" />
+    <option name="REMEMBER_PASSWORDS" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="hotfix/selfie_1.3.1" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="update_selfie_timer_v1.3.4" />
+                    <option name="lastUsedInstant" value="1776420300" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="hotfix/selfie_1.3.1" />
+                    <option name="lastUsedInstant" value="1776420055" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="release/v1.3.1" />
+                    <option name="lastUsedInstant" value="1774412661" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="release/v1.3.0" />
+                    <option name="lastUsedInstant" value="1774348956" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3A97KQrhADruWrIuybCErcJgxiu" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="autoscrollToSource" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Android App.app.executor": "Run",
+    "BundleExportedModule": "form-panda-android.app",
+    "DEBUGGABLE_DEVICE": "google-pixel_6_pro-1B151FDEE00223",
+    "DEBUGGABLE_PROCESS": "com.au.formpanda.debug",
+    "DEBUGGER_ID": "Auto",
+    "ExportBundle.BundlePathForform-panda-android.app": "D:\\form-panda-stc-android\\app",
+    "Gradle.Download Sources.executor": "Run",
+    "GradleDaemonJvmCriteriaMigrationNotification.isNotificationDisabled": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "PROJECT_TRUSTED_KEY": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "SHOW_ALL_PROCESSES": "false",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "com.google.services.firebase.aqiPopupShown": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "update__selfie__timer__v1.3.4",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/form-panda-stc-android/app/libs",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.17",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "AndroidSdkUpdater",
+    "show.migrate.to.gradle.popup": "false"
+  },
+  "keyToStringList": {
+    "ExportApk.BuildVariants": [
+      "release"
+    ],
+    "com.android.tools.idea.sqlite.queryhistory": [
+      "select uploadedPhotoCount from reqs_table where jobID=2342 and selfieTypeId=2 and checkListClassTypeID!=3",
+      "select uploadedPhotoCount from reqs_table where jobID=2342 and selfieTypeId=2 ",
+      "select uploadedPhotoCount from reqs_table where jobID=2342 and selfieTypeId=2 and checkListClassTypeID!=5",
+      "select uploadedPhotoCount from reqs_table where jobID=2342 and selfieTypeId=2",
+      "select uploadedPhotoCount from reqs_table where jobID=2342 and selfieTypeId=2 and isDeleted=0"
+    ]
+  }
+}]]></component>
+  <component name="PsdUISettings">
+    <option name="LAST_EDITED_BUILD_TYPE" value="release" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\form-panda-stc-android\app\libs" />
+    </key>
+    <key name="K2MoveDeclarationsDialog.RECENT_PACKAGE_KEY">
+      <recent name="com.au.formpanda.network.apiservice" />
+      <recent name="com.au.formpanda.data.roomdb" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="app" type="AndroidRunConfigurationType" factoryName="Android App" activateToolWindowBeforeRun="false">
+      <module name="form-panda-android.app" />
+      <option name="ANDROID_RUN_CONFIGURATION_SCHEMA_VERSION" value="1" />
+      <option name="DEPLOY" value="true" />
+      <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
+      <option name="DEPLOY_AS_INSTANT" value="false" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ALL_USERS" value="false" />
+      <option name="ALWAYS_INSTALL_WITH_PM" value="false" />
+      <option name="ALLOW_ASSUME_VERIFIED" value="false" />
+      <option name="CLEAR_APP_STORAGE" value="false" />
+      <option name="DYNAMIC_FEATURES_DISABLED_LIST" value="" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="RESTORE_ENABLED" value="false" />
+      <option name="RESTORE_FILE" value="" />
+      <option name="RESTORE_FRESH_INSTALL_ONLY" value="false" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="false" />
+      <option name="TARGET_SELECTION_MODE" value="DEVICE_AND_SNAPSHOT_COMBO_BOX" />
+      <option name="DEBUGGER_TYPE" value="Auto" />
+      <Auto>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Auto>
+      <Hybrid>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Hybrid>
+      <Java>
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Java>
+      <Native>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Native>
+      <Profilers>
+        <option name="ADVANCED_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_CONFIGURATION_NAME" value="Java/Kotlin Method Sample (legacy)" />
+        <option name="STARTUP_NATIVE_MEMORY_PROFILING_ENABLED" value="false" />
+        <option name="NATIVE_MEMORY_SAMPLE_RATE_BYTES" value="2048" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
+      <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
+      <method v="2">
+        <option name="Android.Gradle.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="12cfa48d-ae9a-4f59-a391-27d8b86932e6" name="Changes" comment="" />
+      <created>1771992868137</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771992868137</updated>
+    </task>
+    <task id="LOCAL-00009" summary="add nmi fixes">
+      <option name="closed" value="true" />
+      <created>1772084661149</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1772084661149</updated>
+    </task>
+    <task id="LOCAL-00010" summary="scanner location fixes">
+      <option name="closed" value="true" />
+      <created>1772093035622</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1772093035622</updated>
+    </task>
+    <task id="LOCAL-00011" summary="alert update">
+      <option name="closed" value="true" />
+      <created>1772164259041</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1772164259041</updated>
+    </task>
+    <task id="LOCAL-00012" summary="context set to Activity">
+      <option name="closed" value="true" />
+      <created>1772165448637</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1772165448637</updated>
+    </task>
+    <task id="LOCAL-00013" summary="update version">
+      <option name="closed" value="true" />
+      <created>1772170502160</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1772170502160</updated>
+    </task>
+    <task id="LOCAL-00014" summary=" in GeoTagImage lateinit property imageDetails has not been initialized">
+      <option name="closed" value="true" />
+      <created>1772173315520</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1772173315520</updated>
+    </task>
+    <task id="LOCAL-00015" summary="remove unused alert from delegate">
+      <option name="closed" value="true" />
+      <created>1772175102994</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1772175102994</updated>
+    </task>
+    <task id="LOCAL-00016" summary="change log updated">
+      <option name="closed" value="true" />
+      <created>1772175944065</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1772175944065</updated>
+    </task>
+    <task id="LOCAL-00017" summary="perform by id fixes">
+      <option name="closed" value="true" />
+      <created>1772425351062</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1772425351062</updated>
+    </task>
+    <task id="LOCAL-00018" summary="selfie timer updated">
+      <option name="closed" value="true" />
+      <created>1772595470661</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1772595470661</updated>
+    </task>
+    <task id="LOCAL-00019" summary="language issue and text left to right set">
+      <option name="closed" value="true" />
+      <created>1772611372367</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1772611372367</updated>
+    </task>
+    <task id="LOCAL-00020" summary="version code update 72">
+      <option name="closed" value="true" />
+      <created>1772615015261</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1772615015261</updated>
+    </task>
+    <task id="LOCAL-00021" summary="back press fixes on scanner">
+      <option name="closed" value="true" />
+      <created>1772617481039</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1772617481039</updated>
+    </task>
+    <task id="LOCAL-00022" summary="notification design fixes">
+      <option name="closed" value="true" />
+      <created>1772767551583</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1772767551583</updated>
+    </task>
+    <task id="LOCAL-00023" summary="selfie timer fixes">
+      <option name="closed" value="true" />
+      <created>1772774883701</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1772774883701</updated>
+    </task>
+    <task id="LOCAL-00024" summary="selfie timer count fixes">
+      <option name="closed" value="true" />
+      <created>1772817200272</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1772817200272</updated>
+    </task>
+    <task id="LOCAL-00025" summary="selfie timer viewmodel fixes">
+      <option name="closed" value="true" />
+      <created>1772820272562</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1772820272562</updated>
+    </task>
+    <task id="LOCAL-00026" summary="selfie timer on ther devices fixes">
+      <option name="closed" value="true" />
+      <created>1772870342457</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1772870342457</updated>
+    </task>
+    <task id="LOCAL-00027" summary="signature enable on selfie basis fixes">
+      <option name="closed" value="true" />
+      <created>1772878373609</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1772878373609</updated>
+    </task>
+    <task id="LOCAL-00028" summary="lib fixes">
+      <option name="closed" value="true" />
+      <created>1772881058657</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1772881058657</updated>
+    </task>
+    <task id="LOCAL-00029" summary="location issue init">
+      <option name="closed" value="true" />
+      <created>1773031107195</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1773031107195</updated>
+    </task>
+    <task id="LOCAL-00030" summary="update geotag image">
+      <option name="closed" value="true" />
+      <created>1773034025701</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1773034025701</updated>
+    </task>
+    <task id="LOCAL-00031" summary="duplicate manual barcode">
+      <option name="closed" value="true" />
+      <created>1773038695464</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1773038695464</updated>
+    </task>
+    <task id="LOCAL-00032" summary="logs setting">
+      <option name="closed" value="true" />
+      <created>1773116188258</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1773116188259</updated>
+    </task>
+    <task id="LOCAL-00033" summary="file fixes">
+      <option name="closed" value="true" />
+      <created>1773120308062</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1773120308062</updated>
+    </task>
+    <task id="LOCAL-00034" summary="Selfie design fixes">
+      <option name="closed" value="true" />
+      <created>1773125971430</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1773125971430</updated>
+    </task>
+    <task id="LOCAL-00035" summary="accuracy set in signature">
+      <option name="closed" value="true" />
+      <created>1773129633072</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1773129633072</updated>
+    </task>
+    <task id="LOCAL-00036" summary="save image to gallery updated">
+      <option name="closed" value="true" />
+      <created>1773202292913</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1773202292913</updated>
+    </task>
+    <task id="LOCAL-00037" summary="geo-tag bold text">
+      <option name="closed" value="true" />
+      <created>1773210068578</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1773210068578</updated>
+    </task>
+    <task id="LOCAL-00038" summary="selfie timer on 3rd selfie">
+      <option name="closed" value="true" />
+      <created>1773213390596</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1773213390596</updated>
+    </task>
+    <task id="LOCAL-00039" summary="update geotag image">
+      <option name="closed" value="true" />
+      <created>1773219590804</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1773219590804</updated>
+    </task>
+    <task id="LOCAL-00040" summary="update save gallery fun">
+      <option name="closed" value="true" />
+      <created>1773220311754</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1773220311754</updated>
+    </task>
+    <task id="LOCAL-00041" summary="removed unused location update">
+      <option name="closed" value="true" />
+      <created>1773221204218</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1773221204218</updated>
+    </task>
+    <task id="LOCAL-00042" summary="selfie capture time">
+      <option name="closed" value="true" />
+      <created>1773222207567</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1773222207567</updated>
+    </task>
+    <task id="LOCAL-00043" summary="random id set">
+      <option name="closed" value="true" />
+      <created>1773226487662</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1773226487662</updated>
+    </task>
+    <task id="LOCAL-00044" summary="release v1.3.1">
+      <option name="closed" value="true" />
+      <created>1773232716704</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1773232716704</updated>
+    </task>
+    <task id="LOCAL-00045" summary="update delete selfie query">
+      <option name="closed" value="true" />
+      <created>1773245759115</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1773245759115</updated>
+    </task>
+    <task id="LOCAL-00046" summary="image name fixes">
+      <option name="closed" value="true" />
+      <created>1773249923040</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1773249923040</updated>
+    </task>
+    <task id="LOCAL-00047" summary="image name fixes">
+      <option name="closed" value="true" />
+      <created>1773249928058</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1773249928058</updated>
+    </task>
+    <task id="LOCAL-00048" summary="save gallery fixes">
+      <option name="closed" value="true" />
+      <created>1773295236892</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1773295236892</updated>
+    </task>
+    <task id="LOCAL-00049" summary="[selfie-timer] 3rd selfie count removed">
+      <option name="closed" value="true" />
+      <created>1773295259282</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1773295259282</updated>
+    </task>
+    <task id="LOCAL-00050" summary="[Selfie timer] deleted 2nd and 3rd selfie">
+      <option name="closed" value="true" />
+      <created>1773305819981</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1773305819983</updated>
+    </task>
+    <task id="LOCAL-00051" summary="[Selfie timer] Delete selfies">
+      <option name="closed" value="true" />
+      <created>1773387809770</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1773387809772</updated>
+    </task>
+    <task id="LOCAL-00052" summary="[Firebase-Crash] Draw canvus set">
+      <option name="closed" value="true" />
+      <created>1773640449449</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1773640449450</updated>
+    </task>
+    <task id="LOCAL-00053" summary="[Selfie Timer] Retake selfie alert added">
+      <option name="closed" value="true" />
+      <created>1773893877829</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1773893877830</updated>
+    </task>
+    <task id="LOCAL-00054" summary="fix/internet_check_selfie_resolution">
+      <option name="closed" value="true" />
+      <created>1774590809549</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1774590809550</updated>
+    </task>
+    <task id="LOCAL-00055" summary="deleted synced selfies">
+      <option name="closed" value="true" />
+      <created>1776325883894</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1776325883894</updated>
+    </task>
+    <task id="LOCAL-00056" summary="deleted synced selfies">
+      <option name="closed" value="true" />
+      <created>1776403460096</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1776403460096</updated>
+    </task>
+    <task id="LOCAL-00057" summary="selfie poupup update and vibration added">
+      <option name="closed" value="true" />
+      <created>1776419800866</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1776419800866</updated>
+    </task>
+    <option name="localTasksCounter" value="58" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="Branch">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="hotfix/selfie_1.3.1" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="update_Selfie_time_v1.12" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="dev_v1.3.1" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="release/v1.2.11" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="dev_v1.2.11" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="dev_eht" />
+                </option>
+              </RecentGroup>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="dev_v1.2.12" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="hotfix/selfie_1.3.1" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="duplicate manual barcode" />
+    <MESSAGE value="logs setting" />
+    <MESSAGE value="file fixes" />
+    <MESSAGE value="Selfie design fixes" />
+    <MESSAGE value="accuracy set in signature" />
+    <MESSAGE value="save image to gallery updated" />
+    <MESSAGE value="geo-tag bold text" />
+    <MESSAGE value="selfie timer on 3rd selfie" />
+    <MESSAGE value="update geotag image" />
+    <MESSAGE value="update save gallery fun" />
+    <MESSAGE value="removed unused location update" />
+    <MESSAGE value="selfie capture time" />
+    <MESSAGE value="random id set" />
+    <MESSAGE value="release v1.3.1" />
+    <MESSAGE value="update delete selfie query" />
+    <MESSAGE value="image name fixes" />
+    <MESSAGE value="save gallery fixes" />
+    <MESSAGE value="[selfie-timer] 3rd selfie count removed" />
+    <MESSAGE value="[Selfie timer] deleted 2nd and 3rd selfie" />
+    <MESSAGE value="[Selfie timer] Delete selfies" />
+    <MESSAGE value="[Firebase-Crash] Draw canvus set" />
+    <MESSAGE value="[Selfie Timer] Retake selfie alert added" />
+    <MESSAGE value="fix/internet_check_selfie_resolution" />
+    <MESSAGE value="deleted synced selfies" />
+    <MESSAGE value="selfie poupup update and vibration added" />
+    <option name="LAST_COMMIT_MESSAGE" value="selfie poupup update and vibration added" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <dependency master-id="0" />
+          <properties class="java.lang.RuntimeException" package="java.lang" />
+          <option name="timeStamp" value="6" />
+        </breakpoint>
+      </breakpoints>
+      <default-breakpoints>
+        <breakpoint enabled="true" type="dart-exception">
+          <dependency id="0" />
+        </breakpoint>
+      </default-breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+  <component name="play_dynamic_filters_status">
+    <option name="appIdToCheckInfo">
+      <map>
+        <entry key="com.au.formpanda">
+          <value>
+            <CheckInfo lastCheckTimestamp="1776409420122" />
+          </value>
+        </entry>
+        <entry key="com.au.formpanda.debug">
+          <value>
+            <CheckInfo lastCheckTimestamp="1776409420122" />
+          </value>
+        </entry>
+        <entry key="com.au.formpanda.debug.test">
+          <value>
+            <CheckInfo lastCheckTimestamp="1776409420122" />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

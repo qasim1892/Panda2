@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Title_Text_Bold_12sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Title_Text_Bold_8sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_8ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Title_Text_Bold_10sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_10ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Title_Text_Semi_Bold_8sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_8ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_semi_bold</item>
+    </style>
+
+
+    <style name="Title_Text_Semi_Bold_12sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_semi_bold</item>
+    </style>
+
+    <style name="Title_Text_Semi_Bold_10sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_10ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_semi_bold</item>
+    </style>
+
+    <style name="Title_Text_Semi_Bold_14sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_14ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_semi_bold</item>
+    </style>
+
+    <style name="Title_Text_Semi_Bold_16sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_semi_bold</item>
+    </style>
+
+    <style name="Title_Text_Semi_Bold_18sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_18ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_semi_bold</item>
+    </style>
+
+    <style name="Title_Text_Bold_25sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_25ssp</item>
+        <item name="android:letterSpacing">-0.08</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Title_Text_Bold_14sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_14ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Title_Text_Bold_15sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_15ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Title_Text_Bold_16sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="fontFamily">@font/open_sans_bold</item>
+    </style>
+
+    <style name="Text_Normal_12sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_10sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_10ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_9sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_9ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_5sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_5ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_6sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_7ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_14sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_14ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_16sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+
+    <style name="Text_Normal_18sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_18ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_20sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_20ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="Text_Normal_24sp">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_24ssp</item>
+        <item name="android:textColorHint">#858585</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="AppSearchView" parent="Widget.AppCompat.SearchView">
+        <item name="searchIcon">@drawable/ic_search_icon</item>
+        <item name="clockIcon">@drawable/ic_clear</item>
+        <item name="queryBackground">@drawable/ic_clear_search</item>
+    </style>
+
+    <style name="alert_dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:windowSoftInputMode">stateUnspecified|adjustPan</item>
+        <item name="android:windowMinWidthMajor">@android:dimen/dialog_min_width_major</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+    </style>
+
+    <style name="bottom_nav_inactive">
+        <item name="android:textSize">@dimen/_10ssp</item>
+        <item name="android:textColor">#676D75</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="bottom_nav_active">
+        <item name="android:textSize">@dimen/_10ssp</item>
+        <item name="fontFamily">@font/open_sans_regular</item>
+    </style>
+
+    <style name="BottomNavigationTheme" parent="Theme.AppCompat.Light" />
+
+    <style name="App.Custom.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/white_f2f1</item>
+    </style>
+
+    <style name="TabLayout" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="textAllCaps">false</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <declare-styleable name="AspectRatioImageView">
+        <attr name="ari_ratio" format="float" />
+    </declare-styleable>
+
+    <style name="DialogTheme" parent="android:Theme.Dialog">
+        <item name="android:windowBackground">@drawable/progress_bg</item>
+    </style>
+
+    <style name="BottomSheetDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/slide_up</item>
+        <item name="android:windowExitAnimation">@anim/slide_down</item>
+    </style>
+
+    <style name="imageViewRounded">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8%</item>
+    </style>
+
+    <style name="imageViewRounded_5">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">3%</item>
+    </style>
+   <style name="imageViewRounded_2per">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">2%</item>
+    </style>
+
+    <style name="Widget.App.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@android:color/transparent</item>
+    </style>
+
+    <style name="CustomDatePickerDialog" parent="ThemeOverlay.AppCompat.Dialog">
+        <item name="colorAccent">@color/purple</item>
+        <item name="android:textColorPrimary">#000000</item>
+    </style>
+
+    <style name="CameraDialogTheme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowIsFloating">false</item>
+    </style>
+
+    <style name="Widget.App.Button.IconOnly" parent="Widget.MaterialComponents.Button">
+        <item name="iconPadding">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="SwitchTextAppearance" parent="@android:style/TextAppearance.Holo.Small">
+        <item name="android:textColor">@color/white_light_dark</item>
+        <item name="android:textSize">@dimen/_10ssp</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape>
+            <corners android:radius="@dimen/_5sdp" />
+            <stroke
+                android:width="@dimen/_1sdp"
+                android:color="@color/primary" />
+
+        </shape>
+    </item>
+    <item android:right="@dimen/_10sdp">
+        <bitmap
+            android:gravity="right|center_vertical"
+            android:src="@drawable/ic_spinner_arrow"
+            android:tint="@color/primary"/>
+    </item>
+</layer-list>

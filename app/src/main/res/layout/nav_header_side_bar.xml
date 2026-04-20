@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+<layout>
+
+    <data>
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_horizontal"
+    android:paddingBottom="@dimen/_10sdp"
+    android:layoutDirection="ltr"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="@dimen/_90sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_marginHorizontal="@dimen/_5sdp"
+        android:layout_marginVertical="@dimen/_10sdp"
+        android:src="@drawable/form_panda_logo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:onClick="@{(v)->clickListener.onClick(v)}"
+        android:src="@drawable/ic_msg"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/imgLogo"
+        app:layout_constraintTop_toTopOf="@+id/imgLogo"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvCec"
+        style="@style/Text_Normal_10sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cec_no"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:layout_constraintStart_toStartOf="@id/imgLogo"
+        app:layout_constraintEnd_toStartOf="@id/tvCecNum"
+        app:layout_constraintHorizontal_bias="0" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvCecNum"
+        style="@style/Text_Normal_10sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_visit120465239"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/imgLogo"
+        app:layout_constraintStart_toEndOf="@id/tvCec"
+        app:layout_constraintEnd_toEndOf="@id/imgLogo"
+        app:layout_constraintHorizontal_bias="0"
+        android:layout_marginStart="@dimen/_2sdp"
+        />
+
+    <include
+        android:id="@+id/layout_profile"
+        layout="@layout/layout_sidebar_profile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginVertical="@dimen/_15sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imgLogo" />
+</androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
+

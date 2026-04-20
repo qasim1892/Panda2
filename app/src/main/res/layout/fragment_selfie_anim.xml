@@ -1,0 +1,67 @@
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="selfieGif"
+            type="int" />
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layoutDirection="ltr">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_anim"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@color/white_light_dark"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            app:layout_constraintBottom_toTopOf="@+id/tv_selfie_desc"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:loadDrawable="@{selfieGif}"
+            tools:src="@drawable/form_panda_logo" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_selfie_desc"
+            style="@style/Text_Normal_14sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_5sdp"
+            android:text="@string/lorem_ipsum"
+            app:layout_constraintBottom_toTopOf="@+id/btn_ok"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_ok"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:backgroundTint="@color/primary_blue"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:text="@string/ok"
+            android:textColor="@color/white"
+            app:cornerRadius="@dimen/_7sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.421"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:strokeColor="@color/primary_blue" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
+

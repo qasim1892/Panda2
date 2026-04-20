@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="userName"
+            type="String" />
+
+        <variable
+            name="profile_placeholder"
+            type="int" />
+
+        <variable
+            name="accreditationNum"
+            type="String" />
+
+        <variable
+            name="profileImage"
+            type="String" />
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/main_toolbar_bg"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingTop="0dp"
+        android:layoutDirection="ltr"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.6">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/imgBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/back"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            tools:src="@drawable/ic_back_circle"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.38" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraint_profile"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:background="@drawable/ic_profile_title_round"
+            android:elevation="0dp"
+            android:onClick="@{(v) -> clickListener.onClick(v)}"
+            android:paddingStart="@dimen/_10sdp"
+            android:paddingEnd="0dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imgProfile"
+                loadFilePreview="@{profileImage}"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                tools:background="@drawable/profile_bg"
+                app:civ_border_width="@dimen/_1sdp"
+                android:elevation="@dimen/_30sdp"
+                android:onClick="@{(v)->clickListener.onClick(v)}"
+                android:outlineProvider="paddedBounds"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:placeholder="@{profile_placeholder}" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/img_Verify"
+                android:layout_width="@dimen/_12sdp"
+                android:layout_height="@dimen/_12sdp"
+                android:layout_marginStart="@dimen/_minus12sdp"
+                android:background="@drawable/ic_verify_bg"
+                android:elevation="@dimen/_40sdp"
+                android:outlineProvider="paddedBounds"
+                android:padding="@dimen/_2sdp"
+                app:layout_constraintBottom_toBottomOf="@id/imgProfile"
+                app:layout_constraintStart_toEndOf="@id/imgProfile"
+                tools:src="@drawable/ic_verified_tick" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvName"
+                style="@style/Title_Text_Semi_Bold_10sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:text="@{userName}"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/white_light_dark"
+                app:layout_constraintBottom_toBottomOf="@+id/imgProfile"
+                app:layout_constraintEnd_toStartOf="@+id/imgProfile"
+                app:layout_constraintTop_toTopOf="@+id/imgProfile"
+                app:layout_constraintVertical_bias="0.19999999"
+                app:layout_constraintWidth_max="@dimen/_180sdp"
+                tools:text="test" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvAccNum"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="start"
+                android:text="@{accreditationNum}"
+                android:layout_marginBottom="@dimen/_3sdp"
+                android:textColor="@color/white_light_dark"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tvName"
+                app:layout_constraintEnd_toStartOf="@+id/imgProfile"
+                app:layout_constraintTop_toBottomOf="@+id/tvName"
+                tools:text="S9266345" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgEditProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_3sdp"
+                app:layout_constraintBottom_toBottomOf="@id/tvName"
+                app:layout_constraintEnd_toStartOf="@+id/tvName"
+                app:layout_constraintTop_toTopOf="@id/tvName"
+                tools:src="@drawable/ic_edit_profile"
+                tools:visibility="visible" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

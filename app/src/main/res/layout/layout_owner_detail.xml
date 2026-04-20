@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="ownerDetails"
+            type="com.au.formpanda.feature.joboverview.presentation.model.JobOwnerDetails" />
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+        <variable
+            name="ownerAddress"
+            type="com.au.formpanda.feature.joboverview.presentation.model.JobOwnerAddress" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/root"
+        android:layoutDirection="ltr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_2sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:background="@color/white"
+            android:elevation="@dimen/_1sdp"
+            app:cardCornerRadius="@dimen/_12sdp"
+            app:cardElevation="@dimen/_1sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constrainOwner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:paddingVertical="@dimen/_10sdp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_name"
+                    style="@style/Title_Text_Semi_Bold_12sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:gravity="center_vertical"
+                    android:text="@{ownerDetails.fullName}"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/guideline_divider"
+                    app:layout_constraintHorizontal_bias="0.36"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.1"
+                    tools:text="@string/mike_hussy" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_nmi"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:drawableEnd="@drawable/ic_note_edit"
+                    app:layout_constraintStart_toStartOf="@id/tv_name"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_name"
+                    tools:text="NMI:1234567890" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_company"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_3sdp"
+                    android:text="@{ownerDetails.companyName}"
+                    android:textviewVisibilityGone="@{ownerDetails.companyName}"
+                    app:layout_constraintEnd_toEndOf="@id/view_divider"
+                    app:layout_constraintStart_toStartOf="@id/tv_name"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_nmi"
+                    tools:text="@string/my_company_name_pty_ltd" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_abn"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:text="@{ownerDetails.abnNumber}"
+                    android:textviewVisibilityGone="@{ownerDetails.abnNumber}"
+                    app:layout_constraintStart_toStartOf="@id/tv_name"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_company"
+                    tools:text="@string/abn_3289238402" />
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@+id/guideline_divider"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintGuide_percent="0.40" />
+
+                <View
+                    android:id="@+id/view_divider"
+                    android:layout_width="@dimen/_1sdp"
+                    android:layout_height="0dp"
+                    android:background="@color/grey_e2"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/guideline_divider"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_phone"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_7sdp"
+                    android:drawableStart="@drawable/ic_phone"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:scrollbars="vertical"
+                    android:textviewVisibilityGone="@{ownerDetails.phoneNumber}"
+                    android:text="@{ownerDetails.phoneNumber}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.12"
+                    app:layout_constraintStart_toEndOf="@id/guideline_divider"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:openDialPad="@{ownerDetails.phoneNumber}"
+                    tools:text="+61045327858585" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_email"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_8sdp"
+                    android:drawableStart="@drawable/ic_mail"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:ellipsize="end"
+                    android:textviewVisibilityGone="@{ownerDetails.emailAddress}"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:scrollbars="vertical"
+                    android:text="@{ownerDetails.emailAddress}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="@id/tv_phone"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_phone"
+                    app:openEmailIntent="@{ownerDetails.emailAddress}"
+                    tools:text="@string/mikehussy114_gmail_com" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_location"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_8sdp"
+                    android:drawableStart="@drawable/ic_loc"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:gravity="center_vertical"
+                    android:scrollbars="vertical"
+                    android:textviewVisibilityGone="@{ownerAddress.installationCompleteAddress}"
+                    android:text="@{ownerAddress.installationCompleteAddress}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="@id/tv_email"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_email"
+                    app:openGoogleMapsForNavigation="@{ownerAddress.installationCompleteAddress}"
+                    tools:text="@string/unit_2_490_kool_kid_street_melbourne_docs_vic_3000" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

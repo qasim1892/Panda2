@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".feature.home.ui.HomeFragment">
+
+    <data>
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+
+        <variable
+            name="navAdapter"
+            type="com.au.formpanda.feature.home.ui.adapter.NavigationMenuAdapter" />
+    </data>
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:id="@+id/drawer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layoutDirection="ltr"
+        tools:openDrawer="start">
+
+        <include
+            android:id="@+id/contentHome"
+            layout="@layout/content_home" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/navigation_layout"
+            android:layout_width="match_parent"
+            android:elevation="@dimen/_10sdp"
+            android:layout_height="match_parent"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:layout_gravity="start"
+            tools:visibility="visible">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:clickable="false"
+                android:focusable="false"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:background="@drawable/background_sidebar_white"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.9">
+
+                <include
+                    android:id="@+id/header"
+                    layout="@layout/nav_header_side_bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView_navbar"
+                    setLinearVerticalAdapter="@{navAdapter}"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/header"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:scrollbarThumbHorizontal="@null"
+                    android:scrollbarThumbVertical="@null"
+                    app:layout_constraintTop_toBottomOf="@+id/header"
+                    tools:listitem="@layout/layout_item_sidebar" />
+
+                <include
+                    android:id="@+id/layout_support"
+                    layout="@layout/layout_sidebar_help_center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toTopOf="@+id/tvLogout"
+                    app:layout_constraintTop_toBottomOf="@+id/recyclerView_navbar" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvLogout"
+                    style="@style/Title_Text_Semi_Bold_12sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:drawablePadding="@dimen/_7sdp"
+                    android:elevation="@dimen/_10sdp"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:text="@string/logout"
+                    app:drawableEndCompat="@drawable/ic_logout"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.drawerlayout.widget.DrawerLayout>
+</layout>

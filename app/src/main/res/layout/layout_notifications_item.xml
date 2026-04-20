@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <import type="android.graphics.Color" />
+
+        <variable
+            name="notificationModel"
+            type="com.au.formpanda.feature.notification.presentation.model.Notification" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:textDirection="ltr"
+        android:paddingVertical="@dimen/_5sdp"
+        app:layout_constraintBottom_toTopOf="@+id/tvDetails"
+        app:layout_constraintTop_toTopOf="@+id/tvDetails">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_dot"
+            android:layout_width="@dimen/_8sdp"
+            android:layout_height="@dimen/_8sdp"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:gravity="center_vertical"
+            android:src="@drawable/ic_gradient_dot"
+            android:visibility="@{notificationModel.hasRead ? View.GONE : View.VISIBLE}"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_title"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_4sdp"
+            android:layout_marginVertical="@dimen/_3sdp"
+            android:text="@{notificationModel.title}"
+            android:textColor="@{notificationModel.hasRead ? @color/grey_7070 : @color/black}"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@id/img_dot"
+            app:layout_constraintTop_toBottomOf="@+id/img_dot"
+            tools:text="Loram Ipsum" />
+
+        <View
+            android:id="@+id/viewVertical"
+            android:layout_width="@dimen/_3sdp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:background="@drawable/grey_rectangle"
+            android:backgroundTint="@color/color_ddee"
+            app:layout_constraintBottom_toBottomOf="@id/tvDetails"
+            app:layout_constraintStart_toStartOf="@id/tv_title"
+            app:layout_constraintTop_toBottomOf="@+id/tv_title" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvDetails"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:minLines="1"
+            android:text="@{notificationModel.description}"
+            android:textColor="@{notificationModel.hasRead ? @color/grey_7070 : @color/black}"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/viewVertical"
+            app:layout_constraintTop_toTopOf="@+id/viewVertical"
+            app:layout_constraintVertical_bias="0.0"
+            tools:text="@tools:sample/lorem/random" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvDate"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:text="@{notificationModel.formattedDate}"
+            android:textColor="@color/color_a5a"
+            app:layout_constraintStart_toStartOf="@id/tvDetails"
+            app:layout_constraintTop_toBottomOf="@+id/tvDetails"
+            tools:text="Friday 25/05/2025" />
+
+        <View
+            android:id="@+id/horizontal_view"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginVertical="@dimen/_4sdp"
+            android:background="@drawable/horizontal_line"
+            android:backgroundTint="@color/grey_e4e8"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDate" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

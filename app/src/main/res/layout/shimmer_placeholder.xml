@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="ltr"
+    android:padding="@dimen/_12sdp">
+
+    <View
+        android:id="@+id/thumbnail"
+        android:layout_width="@dimen/_45sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_marginEnd="@dimen/_12sdp"
+        android:background="@color/shimmer_placeholder" />
+
+    <View
+        android:id="@+id/name"
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        android:layout_toEndOf="@id/thumbnail"
+        android:background="@color/shimmer_placeholder" />
+
+    <View
+        android:layout_width="100dp"
+        android:layout_height="@dimen/_8sdp"
+        android:layout_below="@id/name"
+        android:layout_toEndOf="@id/thumbnail"
+        android:background="@color/shimmer_placeholder" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/thumbnail"
+        android:layout_marginTop="@dimen/_16sdp"
+        android:layout_marginBottom="@dimen/_30sdp"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_8sdp"
+            android:layout_marginEnd="@dimen/_75sdp"
+            android:background="@color/shimmer_placeholder" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_8sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_45sdp"
+            android:background="@color/shimmer_placeholder" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_8sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_145sdp"
+            android:background="@color/shimmer_placeholder" />
+    </LinearLayout>
+</RelativeLayout>

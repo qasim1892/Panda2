@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="model"
+            type="com.au.formpanda.feature.requirements.presentation.model.CheckListPhoto" />
+    </data>
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/half_white"
+        android:layoutDirection="ltr"
+        app:cardElevation="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_55sdp"
+            android:background="@color/half_white">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvCode"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/_30sdp"
+                android:minLines="1"
+                android:text="@{model.scannedCode}"
+                android:textColor="@color/black"
+                app:layout_constraintBottom_toBottomOf="@+id/selectCheckbox"
+                app:layout_constraintStart_toEndOf="@+id/selectCheckbox"
+                app:layout_constraintTop_toTopOf="@+id/selectCheckbox"
+                app:layout_constraintWidth_percent=".7"
+                tools:text="@string/_73727239382397" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/selectCheckbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:background="@android:color/transparent"
+                android:button="@drawable/all_selector"
+                android:textColor="@color/black"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/view4"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:background="@color/dim_black"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/selectCheckbox"
+                app:layout_constraintVertical_bias="1.0" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

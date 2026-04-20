@@ -1,0 +1,18 @@
+<!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/_24sdp"
+    android:height="@dimen/_24sdp"
+    android:viewportWidth="27"
+    android:viewportHeight="27">
+    <path
+        android:fillColor="#E8F3EC"
+        android:pathData="M13.5,13.5m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0"
+        android:strokeWidth="1"
+        android:strokeColor="@color/primary" />
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M8.717,18.391C8.389,18.391 8.107,18.279 7.873,18.055C7.638,17.83 7.521,17.561 7.522,17.247V10.954C7.522,10.639 7.639,10.37 7.873,10.146C8.108,9.921 8.389,9.809 8.717,9.81H11.109V8.666C11.109,8.351 11.226,8.082 11.46,7.857C11.695,7.633 11.976,7.521 12.304,7.521H14.696C15.024,7.521 15.306,7.634 15.54,7.858C15.775,8.082 15.892,8.351 15.891,8.666V9.81H18.283C18.611,9.81 18.893,9.922 19.127,10.146C19.362,10.37 19.479,10.64 19.478,10.954V17.247C19.478,17.562 19.361,17.831 19.127,18.055C18.892,18.279 18.611,18.391 18.283,18.391H8.717ZM8.717,17.247H18.283V10.954H8.717V17.247ZM12.304,9.81H14.696V8.666H12.304V9.81Z" />
+</vector>

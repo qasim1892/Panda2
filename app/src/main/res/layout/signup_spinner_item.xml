@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="itemSpinner"
+            type="com.au.formpanda.feature.signup.presentation.model.Item" />
+
+    </data>
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/white">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/CntName"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textColor="@color/primary"
+            android:layout_marginEnd="@dimen/_20sdp"
+            android:gravity="center_vertical"
+            android:padding="@dimen/_10sdp"
+            android:text="@{itemSpinner.name}"
+            tools:text="spinner hint" />
+    </LinearLayout>
+</layout>
+

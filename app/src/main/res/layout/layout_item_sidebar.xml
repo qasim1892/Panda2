@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <import type="com.au.formpanda.BuildConfig" />
+
+        <variable
+            name="items"
+            type="com.au.formpanda.feature.home.data.model.NavigationItemModel" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_20sdp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/navigation_icon"
+            loadImageResource="@{items.icon}"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription"
+            tools:src="@drawable/ic_dashboard" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/navigation_title"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:gravity="center_vertical"
+            android:text="@{items.title}"
+            android:textColor="@color/grey_262"
+            app:layout_constraintBottom_toBottomOf="@+id/navigation_icon"
+            app:layout_constraintStart_toEndOf="@+id/navigation_icon"
+            app:layout_constraintTop_toTopOf="@+id/navigation_icon"
+            tools:text="Dashboard" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_version"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginVertical="@dimen/_2sdp"
+            android:paddingHorizontal="@dimen/_5sdp"
+            android:textColor="@color/grey_262"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/navigation_icon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/navigation_icon"
+            app:versionText="@{BuildConfig.VERSION_NAME}"
+            tools:text="version"
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

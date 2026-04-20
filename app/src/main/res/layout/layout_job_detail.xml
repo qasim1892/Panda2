@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+   <data>
+       <variable
+           name="jobDetails"
+           type="com.au.formpanda.feature.joboverview.presentation.model.JobDetails" />
+   </data>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_2sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:background="@color/white"
+            android:elevation="@dimen/_1sdp"
+            app:cardCornerRadius="@dimen/_12sdp"
+            app:cardElevation="@dimen/_1sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constrainOwner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:paddingTop="@dimen/_5sdp"
+                android:paddingBottom="@dimen/_15sdp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_job_id_title"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_15sdp"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:gravity="center_vertical"
+                    android:text="@string/job_id"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_job_id"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:scrollbars="vertical"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:gravity="center_vertical|start"
+                    android:text='@{jobDetails.jobTypeName + "_" + String.valueOf(jobDetails.jobID)}'
+                    app:layout_constraintStart_toStartOf="@+id/tv_date_time"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    tools:text="job number"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_ref_title"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_15sdp"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:gravity="center_vertical"
+                    android:text="@string/reference"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_job_id_title" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_ref_"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:scrollbars="vertical"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:gravity="center_vertical|start"
+                    android:text="@{jobDetails.refNumber}"
+                    app:layout_constraintStart_toStartOf="@+id/tv_date_time"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    tools:text="ABCD"
+                    app:layout_constraintTop_toBottomOf="@id/tv_job_id" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_visit_title"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:gravity="center_vertical"
+                    android:text="@string/visit_id"
+                    app:layout_constraintStart_toStartOf="@+id/tv_ref_title"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_ref_title" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_visit"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    tools:text="@string/lorem_ipsum"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:scrollbars="vertical"
+
+                    android:text="@{jobDetails.visitId}"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_visit_title"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintEnd_toEndOf="@+id/tv_ref_"
+                    app:layout_constraintStart_toStartOf="@id/tv_date_time"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_ref_"
+                    app:layout_constraintTop_toTopOf="@+id/tv_visit_title" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_Schedule"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:gravity="center_vertical"
+                    android:text="@string/schedule_date"
+                    app:layout_constraintStart_toStartOf="@+id/tv_ref_title"
+                    app:layout_constraintTop_toBottomOf="@+id/tv_visit_title" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_date_time"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:scrollbars="vertical"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:text="@{jobDetails.scheduleDate}"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintEnd_toEndOf="@+id/tv_ref_"
+                    app:layout_constraintStart_toEndOf="@+id/tv_Schedule"
+                    app:layout_constraintTop_toBottomOf="@id/tv_visit"
+                    tools:text="@string/_04_02_2023_to_04_20_2023" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

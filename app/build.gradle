@@ -1,0 +1,246 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'dagger.hilt.android.plugin'
+    id 'kotlin-android'
+    id 'com.google.devtools.ksp'
+    id 'kotlin-kapt'
+    id "kotlin-parcelize"
+    id "androidx.navigation.safeargs.kotlin"
+    alias(libs.plugins.google.gms.google.services)
+    alias(libs.plugins.compose.compiler)
+    alias(libs.plugins.google.firebase.crashlytics)
+}
+
+android {
+    Properties jksProperties = getJKSProperties()
+    def localProperties = new Properties()
+    localProperties.load(project.rootProject.file('local.properties').newDataInputStream())
+    // For BuildConfig
+    var googleKey = localProperties.getProperty("GOOGLE_KEY", "")
+    var posthogKey = localProperties.getProperty("POSTHOG_API_KEY", "")
+    var postHogHost = localProperties.getProperty("POSTHOG_HOST", "")
+    // For manifest
+    signingConfigs {
+        release {
+            storeFile file('../formpanda_keystore.jks')
+            storePassword jksProperties["STORE_PASSWORD"]
+            keyAlias = jksProperties["KEY_ALIAS"]
+            keyPassword jksProperties["KEY_PASSWORD"]
+        }
+    }
+    namespace libs.versions.application.id.get()
+    compileSdk { compileSdk -> version = release(libs.versions.compileSdk.get().toInteger())
+    }
+    defaultConfig {
+        applicationId libs.versions.application.id.get()
+        minSdkVersion libs.versions.minSdk.get().toInteger()
+        targetSdkVersion libs.versions.targetSdk.get().toInteger()
+        versionCode libs.versions.versionCode.get().toInteger()
+        versionName libs.versions.versionName.get()
+        signingConfig signingConfigs.release
+        multiDexEnabled true
+        renderscriptTargetApi libs.versions.targetSdk.get().toInteger()
+        renderscriptSupportModeEnabled true
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables {
+            useSupportLibrary true
+        }
+    }
+
+    def applyCommonConfig = { buildType, envPrefix, isLog, isDebuggable, isMinify ->
+        buildType.with {
+            debuggable isDebuggable
+            minifyEnabled isMinify
+
+            buildConfigField "boolean", "IS_LOG_MODE", isLog.toString()
+
+            buildConfigField "String", "SERVER_URL_LOGIN",
+                    "\"${localProperties.getProperty("${envPrefix}_LOGIN_URL")}\""
+
+            buildConfigField "String", "SERVER_URL_STC",
+                    "\"${localProperties.getProperty("${envPrefix}_STC_URL")}\""
+
+            buildConfigField "String", "DELCARATION_URL",
+                    "\"${localProperties.getProperty("${envPrefix}_DELCARATION_URL")}\""
+
+            buildConfigField "String", "SECRET_KEY",
+                    "\"${localProperties.getProperty("SECRET_KEY")}\""
+
+            buildConfigField "String", "GOOGLE_KEY", "\"$googleKey\""
+            buildConfigField "String", "POSTHOG_HOST", "\"$postHogHost\""
+            buildConfigField "String", "POSTHOG_API_KEY", "\"$posthogKey\""
+
+            signingConfig signingConfigs.release
+
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"),
+                    "proguard-rules.pro")
+        }
+    }
+    buildFeatures {
+        dataBinding true
+        buildConfig = true
+        compose = true
+    }
+    composeOptions {
+        kotlinCompilerExtensionVersion = "1.5.15"
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+            applyCommonConfig(delegate,
+                    "DEBUG",
+                    true,
+                    true,
+                    false)
+        }
+
+        QA {
+            applicationIdSuffix ".debug"
+            applyCommonConfig(delegate,
+                    "QA",
+                    true,
+                    true,
+                    false)
+        }
+
+        productionlog {
+            applyCommonConfig(delegate,
+                    "PRODUCTION",
+                    true,
+                    true,
+                    false)
+        }
+
+        release {
+            applyCommonConfig(delegate,
+                    "PRODUCTION",
+                    false,
+                    false,
+                    true)
+        }
+
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+        coreLibraryDesugaringEnabled true
+
+    }
+    lint {
+        abortOnError false
+    }
+    firebaseCrashlytics {
+        mappingFileUploadEnabled true
+    }
+}
+
+def getJKSProperties() {
+    Properties props = new Properties()
+    if (file('../jks.properties').exists()) {
+        props.load(project.rootProject.file('jks.properties').newDataInputStream())
+    }
+    return props
+}
+
+dependencies {
+    implementation files('libs/MPAndroidChart-v3.0.1.jar')
+    implementation(files("libs/barkoder.aar"))
+    implementation libs.core.ktx
+    implementation libs.appcompat
+    implementation libs.constraintlayout
+    implementation libs.annotation
+    implementation libs.lifecycle.livedata.ktx
+    implementation libs.lifecycle.viewmodel.ktx
+    implementation libs.lifecycle.runtime.ktx
+
+    //Material Design
+    implementation libs.material
+
+    //Dagger-Hilt
+    implementation libs.hilt.android
+    implementation libs.hilt.work
+    kapt(libs.hilt.compiler)
+
+    //Navigation
+    implementation libs.navigation.fragment
+    implementation libs.navigation.ui
+
+    // Networking
+    implementation libs.okhttp.logging.interceptor
+    implementation libs.retrofit
+    implementation libs.converter.gson
+    implementation libs.circleimageview
+    //leak Canary
+    // debugImplementation libs.leakcanary.android
+
+    //Facebook shimmer
+    implementation libs.shimmer
+    // Network Debugger
+    debugImplementation(libs.chucker)
+    releaseImplementation(libs.chucker)
+    productionlogImplementation(libs.chucker)
+    //Event Bus
+    implementation(libs.eventbus)
+    //date range picker
+    implementation libs.calendarview
+    //datastore-pref
+    implementation libs.datastore
+
+    //Glide
+    implementation libs.glide
+    implementation libs.okhttp3
+    implementation(libs.glide.okhttp.integration) {
+        exclude group: 'glide-parent'
+    }
+
+    //Google services
+    implementation(libs.places)
+    implementation libs.play.services.location
+    //Room Database
+    implementation libs.room.runtime
+    ksp(libs.room.complie)
+    implementation(libs.room.ktx)
+
+    //swipe to refresh
+    implementation(libs.swipe.to.refresh)
+
+    //CameraX
+    implementation libs.camera.core
+    implementation libs.camera.camera2
+    implementation libs.camera.lifecycle
+    implementation libs.camera.view
+    implementation libs.androidx.camera.extensions
+    //In-app Update
+    implementation(libs.google.play.update)
+    //firebase
+    implementation(libs.firebase.messaging)
+    implementation(libs.firebase.crashlytics)
+    implementation libs.play.services.auth
+    implementation libs.googleid
+    implementation libs.firebase.auth.ktx
+    // implementation libs.firebase.analytics.ktx
+
+
+    //compose
+    implementation(libs.androidx.ui.tooling.preview)
+    implementation(libs.androidx.activity.compose)
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.ui)
+    implementation(libs.material3)
+
+    //WorkManager
+    implementation(libs.androidx.compiler)
+    ksp(libs.androidx.hilt.compiler)
+    implementation(libs.work.runtime.ktx)
+
+    //remove crash on old version
+    coreLibraryDesugaring libs.desugar.jdk.libs
+
+    //outlook login
+    implementation libs.msal
+    //PostHog Logs
+    implementation libs.posthog.android
+}

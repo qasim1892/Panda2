@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Qasim Abbasi Copyright (c) 14/09/2022, 10:45 AM
+  -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="@dimen/_16sdp"
+    android:insetRight="@dimen/_16sdp">
+    <shape android:shape="rectangle">
+        <stroke
+            android:width="@dimen/_1sdp"
+            android:color="@color/grey_b5" />
+        <solid android:color="@color/white" />
+        <corners android:radius="@dimen/_12sdp" />
+    </shape>
+</inset>

@@ -1,0 +1,7 @@
+<!-- res/drawable/rounded_shape.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/_6sdp" />
+    <stroke
+        android:width="@dimen/_1sdp"
+        android:color="#E0E0E0" />
+</shape>

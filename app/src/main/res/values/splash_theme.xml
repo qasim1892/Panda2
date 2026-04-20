@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2025.
+  -->
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+        <style name="Theme.MyApp.Splash" parent="Theme.Material3.Light.NoActionBar">
+            <item name="android:windowSplashScreenBackground" tools:ignore="NewApi">@android:color/transparent</item>
+            <item name="android:windowBackground">@android:color/transparent</item>
+            <item name="android:windowIsTranslucent">true</item>
+            <item name="android:windowSplashScreenAnimatedIcon" tools:ignore="NewApi">@null</item>
+            <item name="android:windowSplashScreenAnimationDuration" tools:ignore="NewApi">0</item>
+        </style>
+</resources>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="profileModel"
+            type="com.au.formpanda.feature.profile.presentation.model.ProfileModel" />
+    </data>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_12sdp"
+        android:layout_marginVertical="@dimen/_5sdp"
+        android:background="@color/white"
+        android:elevation="@dimen/_2sdp"
+        app:cardCornerRadius="@dimen/_10sdp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            android:elevation="0dp">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgStatus"
+                loadImageResource="@{profileModel.icon}"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="0dp"
+                android:background="@drawable/top_rounded_white_bg"
+                android:backgroundTint="@{profileModel.bgColor}"
+                android:gravity="center_horizontal"
+                android:padding="@dimen/_8sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:src="@drawable/ic_verified"
+                tools:visibility="visible" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvUnit"
+                style="@style/Title_Text_Bold_12sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_12sdp"
+                android:paddingTop="@dimen/_8sdp"
+                android:text="@{profileModel.title}"
+                android:textColor="@color/black"
+                app:layout_constraintStart_toEndOf="@+id/imgStatus"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="Signature" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDesc"
+                style="@style/Text_Normal_10sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:lines="3"
+                android:minHeight="@dimen/_30sdp"
+                android:minLines="2"
+                android:paddingBottom="@dimen/_16sdp"
+                android:text="@{profileModel.desc}"
+                android:textColor="@color/black"
+                app:layout_constraintStart_toStartOf="@+id/tvUnit"
+                app:layout_constraintTop_toBottomOf="@id/tvUnit"
+                app:layout_constraintWidth_percent=".7"
+                tools:text="We will use this to validate your ID." />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgNext"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:paddingVertical="@dimen/_20sdp"
+                android:src="@drawable/ic_forward_arrow"
+                app:layout_constraintBottom_toBottomOf="@+id/tvDesc"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FAFAFA" /> <!-- Fill color -->
+    <stroke
+        android:width="1.5dp"
+        android:color="#EBEBEB" /> <!-- Border color and width -->
+    <corners android:radius="@dimen/_20sdp" /> <!-- Corner radius -->
+</shape>

@@ -1,0 +1,31 @@
+<!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="@dimen/_35sdp"
+    android:height="@dimen/_35sdp"
+    android:viewportWidth="50"
+    android:viewportHeight="50">
+    <path android:pathData="M25,25m-25,0a25,25 0,1 1,50 0a25,25 0,1 1,-50 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="25"
+                android:endY="50"
+                android:startX="25"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#53516D"
+                    android:offset="0" />
+                <item
+                    android:color="#53516D"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M25,16.515L16.515,25L25,33.485L33.485,25L25,16.515ZM25.707,14.393L35.607,24.293C35.794,24.481 35.9,24.735 35.9,25C35.9,25.265 35.794,25.52 35.607,25.707L25.707,35.607C25.52,35.795 25.265,35.9 25,35.9C24.735,35.9 24.48,35.795 24.293,35.607L14.393,25.707C14.205,25.52 14.1,25.265 14.1,25C14.1,24.735 14.205,24.481 14.393,24.293L24.293,14.393C24.48,14.206 24.735,14.101 25,14.101C25.265,14.101 25.52,14.206 25.707,14.393ZM26,23V20.5L29.5,24L26,27.5V25H23V28H21V24C21,23.735 21.105,23.481 21.293,23.293C21.48,23.106 21.735,23 22,23H26Z" />
+</vector>

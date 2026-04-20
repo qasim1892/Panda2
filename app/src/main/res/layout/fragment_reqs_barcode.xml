@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".feature.reqsbarcode.ui.ReqsBarcodeFragment">
+
+    <data>
+
+        <variable
+            name="onclickItem"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+
+        <variable
+            name="adapterBarcode"
+            type="com.au.formpanda.feature.reqsbarcode.ui.adapter.ReqsBarcodeAdapter" />
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layoutDirection="ltr"
+        android:background="@color/half_white">
+
+        <include
+            android:id="@+id/layout_header"
+            layout="@layout/header_secondary"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintHeight_percent="0.15"
+            app:layout_constraintTop_toTopOf="parent" />
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/selectAll"
+            android:layout_width="@dimen/_23sdp"
+            android:layout_height="@dimen/_23sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:background="@android:color/transparent"
+            android:button="@drawable/all_selector"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/layout_header"
+            tools:visibility="visible" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_checkbox"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_4sdp"
+            android:fontFamily="@font/open_sans_regular"
+            android:text="@string/select_all"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/selectAll"
+            app:layout_constraintStart_toEndOf="@+id/selectAll"
+            app:layout_constraintTop_toTopOf="@+id/selectAll"
+            tools:visibility="visible" />
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/serial_swipe_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/layout_header">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/barcodeRecyclerView"
+            setLinearVerticalAdapter="@{adapterBarcode}"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:visibility="gone"
+            tools:listitem="@layout/layout_reqs_barcode"
+            tools:visibility="visible" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <include
+            android:id="@+id/shimmer_layout"
+            layout="@layout/custom_shimmer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginVertical="@dimen/_8sdp"
+            app:layout_constraintBottom_toTopOf="@+id/scanBarcode"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/selectAll" />
+
+        <include
+            android:id="@+id/layout_empty"
+            layout="@layout/layout_empty_photos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/scanBarcode"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_40sdp"
+            android:background="@drawable/ic_scan_circle"
+            android:contentDescription="@string/image_menu"
+            android:elevation="@dimen/_10sdp"
+            android:onClick="@{(v) -> onclickItem.onClick(v)}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_scan"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/open_sans_regular"
+            android:text="@string/scan_barcode"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="@+id/scanBarcode"
+            app:layout_constraintStart_toStartOf="@+id/scanBarcode"
+            app:layout_constraintTop_toBottomOf="@+id/scanBarcode" />
+
+        <include
+            android:id="@+id/layout_options"
+            layout="@layout/requirements_option_buttons"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@drawable/top_curve_bg"
+            android:backgroundTint="@color/white_fa"
+            android:elevation="@dimen/_20sdp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.13"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

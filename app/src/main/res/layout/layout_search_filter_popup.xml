@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_12sdp"
+        android:layout_marginVertical="@dimen/_5sdp"
+        android:background="@color/white"
+        android:layoutDirection="ltr"
+        android:elevation="@dimen/_2sdp"
+        app:cardCornerRadius="@dimen/_15sdp"
+        >
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_65sdp"
+            android:background="@color/white"
+            android:elevation="0dp"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDesc"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/_30sdp"
+                android:minLines="1"
+                android:text="@string/pvd"
+                android:textColor="@color/black"
+                app:layout_constraintBottom_toBottomOf="@+id/selectFilter"
+                app:layout_constraintStart_toEndOf="@+id/selectFilter"
+                app:layout_constraintTop_toTopOf="@+id/selectFilter"
+                app:layout_constraintWidth_percent=".7"
+                tools:text="@string/pvd" />
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/selectFilter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:background="@android:color/transparent"
+                android:button="@drawable/checkbox_selector"
+                android:textColor="@color/black"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

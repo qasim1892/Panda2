@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2024 Qasim Abbasi
+  -->
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".feature.signup.ui.SignupFragment">
+
+    <data>
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <com.au.formpanda.custemviews.CustomScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:layoutDirection="ltr"
+        android:fillViewport="true">
+
+        <com.au.formpanda.custemviews.CustomConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <include
+                android:id="@+id/layout_header"
+                layout="@layout/signup_header"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_120sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0" />
+
+            <LinearLayout
+                android:id="@+id/social_login_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:layout_marginHorizontal="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@id/layout_header">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/Title_Text_Bold_16sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:text="@string/hello" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/Title_Text_Bold_16sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:text="@string/register_to_get_started" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/gmail_login"
+                    style="@style/Title_Text_Semi_Bold_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_45sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:backgroundTint="@color/white_light_dark"
+                    android:gravity="center"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:text="@string/sign_in_with_google"
+                    android:textColor="@color/black_1a"
+                    app:cornerRadius="@dimen/_7sdp"
+                    app:icon="@drawable/ic_g_oo_gole"
+                    app:iconGravity="textStart"
+                    app:iconSize="@dimen/_16sdp"
+                    app:rippleColor="@color/image_background"
+                    app:strokeColor="@color/white_eff"
+                    app:strokeWidth="@dimen/_1sdp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/outlook_login"
+                    style="@style/Title_Text_Semi_Bold_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_45sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:backgroundTint="@color/white_light_dark"
+                    android:gravity="center"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:text="@string/sign_in_with_outlook"
+                    android:textColor="@color/black_1a"
+                    app:cornerRadius="@dimen/_7sdp"
+                    app:icon="@drawable/outlook_icon"
+                    app:iconGravity="textStart"
+                    app:iconSize="@dimen/_16sdp"
+                    app:rippleColor="@color/image_background"
+                    app:strokeColor="@color/white_eff"
+                    app:strokeWidth="@dimen/_1sdp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/apple_login"
+                    style="@style/Title_Text_Semi_Bold_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_45sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:backgroundTint="@color/white_light_dark"
+                    android:gravity="center"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:text="@string/sign_in_with_outlook"
+                    android:textColor="@color/black_1a"
+                    app:cornerRadius="@dimen/_7sdp"
+                    app:icon="@drawable/ic_apple"
+                    app:iconGravity="textStart"
+                    app:iconSize="@dimen/_16sdp"
+                    app:rippleColor="@color/image_background"
+                    app:strokeColor="@color/white_eff"
+                    app:strokeWidth="@dimen/_1sdp" />
+
+                <include
+                    android:id="@+id/layout_or"
+                    layout="@layout/layout_or"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:orientation="vertical"
+                android:padding="@dimen/_5sdp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/social_login_container">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tvUserDetails"
+                        style="@style/Title_Text_Bold_16sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:text="@string/user_details" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tvPleaseProvide"
+                        style="@style/Text_Normal_12sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:layout_marginVertical="@dimen/_5sdp"
+                        android:text="@string/please_provide_the_following_details"
+                        android:textColor="@color/primary" />
+
+                    <include
+                        android:id="@+id/userFields"
+                        layout="@layout/user_fields"
+                        android:layout_marginTop="@dimen/_1sdp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <include
+                        android:id="@+id/accountTypeFields"
+                        layout="@layout/account_type_fields"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+
+                    <LinearLayout
+                        android:id="@+id/llTermsAndConditions"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="@dimen/_8sdp"
+                        android:gravity="top"
+                        android:orientation="horizontal"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/linearLayoutConditions">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/ivCheck"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/services_and_privacy_policy_signup"
+                            android:onClick="@{(v)->clickListener.onClick(v)}"
+                            android:src="@drawable/unchecked_radio_btn" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/accept_terms"
+                            style="@style/Text_Normal_10sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_1sdp"
+                            android:layout_marginHorizontal="@dimen/_5sdp"
+                            tools:text="@string/accept_terms_and_policy"
+                            android:textColor="@color/primary" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSignup"
+                        style="@style/Text_Normal_12sp"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginVertical="@dimen/_8sdp"
+                        android:backgroundTint="@color/disabled_grey"
+                        android:onClick="@{(v)->clickListener.onClick(v)}"
+                        android:text="@string/signup"
+                        app:rippleColor="@color/image_background"
+                        android:textColor="@color/white"
+                        app:cornerRadius="@dimen/_8sdp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/llTermsAndConditions"
+                        app:layout_constraintHorizontal_bias="0.421"
+                        app:layout_constraintVertical_bias="0.0"
+                        android:enabled="false"
+                        android:clickable="false" />
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_Login"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:onClick="@{(v)->clickListener.onClick(v)}"
+                    android:padding="@dimen/_1sdp"
+                    android:text="@string/already_registered"
+                    android:layout_gravity="center"
+                    android:textColor="@color/primary" />
+
+            </LinearLayout>
+        </com.au.formpanda.custemviews.CustomConstraintLayout>
+    </com.au.formpanda.custemviews.CustomScrollView>
+</layout>

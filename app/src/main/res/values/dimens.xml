@@ -1,0 +1,35 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="appbar_padding">16dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="appbar_padding_top">8dp</dimen>
+    <dimen name="nav_header_vertical_spacing">8dp</dimen>
+    <dimen name="nav_header_height">176dp</dimen>
+
+    <!--saif-->
+    <dimen name="smallText">@dimen/_12ssp</dimen>   //15sp for text
+    <dimen name="extra_smallText">@dimen/_11ssp</dimen>     //14sp for text
+    <dimen name="mediumText">@dimen/_13ssp</dimen>     //16sp for text
+    <dimen name="largeText">@dimen/_15ssp</dimen>     //20sp for text
+
+    <dimen name="marginBottomSheetItems">@dimen/_8sdp</dimen> //13dp margin
+    <dimen name="normalMargin">@dimen/_6sdp</dimen> //13dp margin
+    <dimen name="marginMedium">@dimen/_12sdp</dimen> //16dp
+    <dimen name="marginLarge">@dimen/_18sdp</dimen> //24dp
+    <dimen name="extra_smallVectorSize">@dimen/_17sdp</dimen>
+    <dimen name="mediumVectorSize">@dimen/_23sdp</dimen>
+    <dimen name="extraLargeVectorSize">@dimen/_32sdp</dimen>
+    <dimen name="largeVectorSize">@dimen/_27sdp</dimen>
+    <dimen name="spinnerHeightSize">@dimen/_33sdp</dimen>
+    <dimen name="spinnerItemSize">@dimen/_33sdp</dimen>
+    <dimen name="buttonHeightSize">@dimen/_30sdp</dimen>
+
+
+    <!--Rounded Progress Bar on Job Completion-->
+    <dimen name="rpb_default_text_padding">@dimen/_5sdp</dimen>
+    <dimen name="rpb_default_text_size">@dimen/_10sdp</dimen>
+    <dimen name="rpb_default_corner_radius">0dp</dimen>
+
+</resources>

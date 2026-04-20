@@ -1,0 +1,14 @@
+{
+  "client_id": "e5e04587-da21-449e-b41d-abbb95d62fb6",
+  "authorization_user_agent": "WEBVIEW",
+  "redirect_uri": "msauth://com.au.formpanda/b70jlDkPkrVWeSOHevNoxImWjEQ%3D",
+  "authorities": [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADandPersonalMicrosoftAccount",
+        "tenant_id": "common"
+      }
+    }
+  ]
+}

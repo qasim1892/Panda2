@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FP Dev</string>
+    <string name="client_id">818766945831-792iqdvs797ecqvim9mhiq3vc6sq4rd1.apps.googleusercontent.com</string>
+    <string name="msal_client_id">a0a978e7-0f25-4276-b242-e34b4db8e095</string>
+</resources>
+

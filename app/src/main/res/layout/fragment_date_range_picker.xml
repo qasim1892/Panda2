@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="ltr"
+        android:orientation="vertical">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_calendar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_startDate"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="0dp"
+                android:background="@drawable/ic_date_range_bg"
+                android:gravity="center_horizontal"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:paddingVertical="@dimen/_7sdp"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.4"
+                tools:text="Feb 6, 2023" />
+
+            <View
+                android:id="@+id/v_divider"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_1sdp"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:background="@color/grey_66"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_startDate"
+                app:layout_constraintEnd_toStartOf="@+id/tv_endDate"
+                app:layout_constraintStart_toEndOf="@+id/tv_startDate"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.03" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_endDate"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:background="@drawable/ic_date_range_bg"
+                android:gravity="center_horizontal"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:paddingVertical="@dimen/_7sdp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.4"
+                tools:text="Feb 10, 2023" />
+
+            <LinearLayout
+                android:id="@+id/llChips"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal"
+                android:weightSum="3"
+                android:layout_marginVertical="@dimen/_8sdp"
+                android:padding="@dimen/_8sdp"
+                app:layout_constraintTop_toBottomOf="@+id/tv_startDate"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_today"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_margin="@dimen/_2sdp"
+                        android:checkable="true"
+                        android:textColor="@color/chip_text_color"
+                        android:text="@string/today"
+                        android:textSize="@dimen/_10ssp"
+                        android:textAlignment="center"
+                        app:chipStrokeWidth="1dp"
+                        app:chipStrokeColor="@color/hint_color"
+                        app:chipBackgroundColor="@color/chip_background_color"
+                        app:checkedIcon="@drawable/ic_check"
+                        app:checkedIconVisible="true" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_week"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_margin="@dimen/_2sdp"
+                        android:checkable="true"
+                        android:textColor="@color/chip_text_color"
+                        android:text="@string/week"
+                        android:textSize="@dimen/_10ssp"
+                        android:textAlignment="center"
+                        app:chipStrokeWidth="1dp"
+                        app:chipStrokeColor="@color/hint_color"
+                        app:chipBackgroundColor="@color/chip_background_color"
+                        app:checkedIcon="@drawable/ic_check"
+                        app:checkedIconVisible="true" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_month"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_margin="@dimen/_2sdp"
+                        android:checkable="true"
+                        android:text="@string/month"
+                        android:textSize="@dimen/_10ssp"
+                        android:textAlignment="center"
+                        app:chipStrokeWidth="1dp"
+                        app:chipStrokeColor="@color/hint_color"
+                        android:textColor="@color/chip_text_color"
+                        app:chipBackgroundColor="@color/chip_background_color"
+                        app:checkedIcon="@drawable/ic_check"
+                        app:checkedIconVisible="true" />
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgPreviousMonth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_10sdp"
+                android:layout_marginVertical="@dimen/_14sdp"
+                app:layout_constraintStart_toStartOf="@+id/tv_startDate"
+                app:layout_constraintTop_toBottomOf="@id/llChips"
+                app:srcCompat="@drawable/ic_left_16" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvMonth"
+                style="@style/Title_Text_Semi_Bold_12sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_14sdp"
+                android:textColor="@color/black"
+                app:layout_constraintEnd_toStartOf="@id/imgNextMonth"
+                app:layout_constraintStart_toEndOf="@id/imgPreviousMonth"
+                app:layout_constraintTop_toBottomOf="@id/llChips"
+                tools:text="April 2018" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgNextMonth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_10sdp"
+                android:layout_marginVertical="@dimen/_14sdp"
+                app:layout_constraintEnd_toEndOf="@+id/tv_endDate"
+                app:layout_constraintTop_toBottomOf="@id/llChips"
+                app:srcCompat="@drawable/ic_right_16" />
+
+            <include
+                android:id="@+id/legendLayout"
+                layout="@layout/calendar_day_legend_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_18sdp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvMonth" />
+
+            <com.au.formpanda.custemviews.StcCalendarView
+                android:id="@+id/calendarView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_marginVertical="@dimen/_10sdp"
+                app:cv_dayViewResource="@layout/layout_days"
+                app:cv_orientation="horizontal"
+                app:cv_outDateStyle="endOfRow"
+                app:cv_scrollPaged="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/legendLayout" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:id="@+id/v_divider_calender"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@color/grey_e4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_calendar" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/cancelButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/ic_border_button_bg"
+            android:elevation="@dimen/_3sdp"
+            android:text="@string/cancel"
+            android:textAllCaps="false"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/v_divider_calender"
+            app:layout_constraintWidth_percent="0.42" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/applyButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:layout_weight="1"
+            android:background="@drawable/ic_filled_button_bg"
+            android:backgroundTint="@color/primary"
+            android:elevation="@dimen/_3sdp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:text="@string/apply"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/v_divider_calender"
+            app:layout_constraintWidth_percent="0.42" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

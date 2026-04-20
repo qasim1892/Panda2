@@ -1,0 +1,22 @@
+<!--
+  ~ Copyright (c) 2024 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/_120sdp"
+    android:height="@dimen/_30sdp"
+    android:viewportWidth="151"
+    android:viewportHeight="37">
+    <path
+        android:fillAlpha="0.06"
+        android:fillColor="#53516D"
+        android:pathData="M8,4.5L136,4.5A7.5,7.5 0,0 1,143.5 12L143.5,29A7.5,7.5 0,0 1,136 36.5L8,36.5A7.5,7.5 0,0 1,0.5 29L0.5,12A7.5,7.5 0,0 1,8 4.5z"
+        android:strokeWidth="1"
+        android:strokeColor="#53516D" />
+    <path
+        android:fillColor="#F6F6F6"
+        android:pathData="M143.15,0L143.15,0A7.5,7.5 0,0 1,150.65 7.5L150.65,7.5A7.5,7.5 0,0 1,143.15 15L143.15,15A7.5,7.5 0,0 1,135.65 7.5L135.65,7.5A7.5,7.5 0,0 1,143.15 0z" />
+    <path
+        android:fillColor="#53516D"
+        android:pathData="M143.15,1.41C139.79,1.41 137.06,4.14 137.06,7.5C137.06,10.86 139.79,13.59 143.15,13.59C146.51,13.59 149.25,10.86 149.25,7.5C149.25,4.14 146.51,1.41 143.15,1.41ZM143.15,2.34C146.01,2.34 148.31,4.65 148.31,7.5C148.31,10.35 146.01,12.66 143.15,12.66C140.3,12.66 138,10.35 138,7.5C138,4.65 140.3,2.34 143.15,2.34ZM141.38,5.05L140.71,5.73L142.48,7.5L140.71,9.27L141.38,9.95L143.15,8.17L144.93,9.95L145.6,9.27L143.83,7.5L145.6,5.73L144.93,5.05L143.15,6.83L141.38,5.05Z" />
+</vector>

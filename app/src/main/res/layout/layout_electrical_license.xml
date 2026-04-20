@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.au.formpanda.custemviews.CustomConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="ltr"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvState"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:text="@string/state"
+            android:textColor="@color/primary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <androidx.appcompat.widget.AppCompatSpinner
+            android:id="@+id/spinner"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_35sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            style="@style/Text_Normal_12sp"
+            android:background="@drawable/spinner_background"
+            app:layout_constraintWidth_percent="0.45"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvState" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_electrical_license"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/electrician_license"
+            android:textColor="@color/primary"
+            app:layout_constraintStart_toStartOf="@+id/et_electrical_license"
+            app:layout_constraintTop_toTopOf="@+id/tvState" />
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/et_electrical_license"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:imeOptions="actionDone"
+            android:layout_height="@dimen/_35sdp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:textDirection="ltr"
+            android:singleLine="true"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            app:layout_constraintBottom_toBottomOf="@+id/spinner"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:background="@drawable/signin_fields_background"
+            android:hint="@string/electrical_license"
+            android:digits="@string/alpha_numeric_input"
+            app:layout_constraintStart_toEndOf="@+id/spinner"
+            app:layout_constraintTop_toTopOf="@+id/spinner"
+            app:layout_constraintWidth_percent="0.45"
+            android:padding="@dimen/_10sdp"
+            android:textColor="@color/primary"
+            android:textColorHint="@color/grey_b5" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/remove_icon"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|end"
+            android:layout_weight="0.1"
+            android:src="@drawable/ic_remove"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="@+id/et_electrical_license"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/et_electrical_license"
+            app:layout_constraintTop_toTopOf="@+id/et_electrical_license" />
+    </com.au.formpanda.custemviews.CustomConstraintLayout>
+</layout>

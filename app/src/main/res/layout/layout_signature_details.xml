@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <import type="android.view.View" />
+
+        <variable
+            name="signatureModel"
+            type="com.au.formpanda.feature.signaturedetails.presentation.model.Signature" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_8sdp"
+        android:layout_marginVertical="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:layoutDirection="ltr"
+        android:background="@drawable/white_rounded_bg"
+        android:backgroundTint="@color/white"
+        android:elevation="@dimen/_4sdp"
+        android:paddingVertical="@dimen/_5sdp">
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/image_profile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_signature_details" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_label"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:fontFamily="@font/open_sans_semi_bold"
+            android:text="@{signatureModel.label}"
+            android:textAllCaps="true"
+            app:layout_constraintBottom_toBottomOf="@+id/image_profile"
+            app:layout_constraintStart_toEndOf="@+id/image_profile"
+            app:layout_constraintTop_toTopOf="@+id/image_profile"
+            tools:text="@string/system_owner" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_get_sign"
+            style="@style/Title_Text_Semi_Bold_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:background="@drawable/grey_rect"
+            android:drawableStart="@drawable/ic_get_sign"
+            android:paddingHorizontal="@dimen/_8sdp"
+            android:paddingVertical="@dimen/_5sdp"
+            android:text="@string/get_signature"
+            android:textAllCaps="false"
+            app:layout_constraintBottom_toBottomOf="@+id/image_profile"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/image_profile"
+            tools:text="@string/get_signature" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_name_Title"
+            style="@style/Title_Text_Semi_Bold_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_16sdp"
+            android:drawableStart="@drawable/ic_name_icon"
+            android:drawablePadding="@dimen/_5sdp"
+            android:text="@string/name"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@id/image_profile"
+            app:layout_constraintTop_toBottomOf="@+id/image_profile" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_name"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:layout_height="0dp"
+            android:layout_marginStart="@dimen/_24sdp"
+            android:layout_marginEnd="@dimen/_7sdp"
+            android:text="@{signatureModel.fullName}"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_name_Title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@+id/tv_name_Title"
+            app:layout_constraintTop_toTopOf="@+id/tv_name_Title"
+            tools:text="Jhon Doe" />
+
+        <include
+            android:id="@+id/divider1"
+            layout="@layout/horizontal_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginHorizontal="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_name_Title" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_phone_Title"
+            style="@style/Title_Text_Semi_Bold_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:drawableStart="@drawable/ic_tell"
+            android:drawablePadding="@dimen/_5sdp"
+            android:text="@string/mobile_title"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@id/image_profile"
+            app:layout_constraintTop_toBottomOf="@+id/divider1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_PhoneNumber"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_7sdp"
+            android:gravity="center_vertical"
+            android:maxLines="2"
+            android:text="@{signatureModel.mobileNumber}"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_phone_Title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_name"
+            app:layout_constraintTop_toTopOf="@+id/tv_phone_Title"
+            app:openDialPad="@{signatureModel.mobileNumber}"
+            tools:text="@string/_6120478704691" />
+
+        <include
+            android:id="@+id/divider2"
+            layout="@layout/horizontal_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginHorizontal="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_phone_Title" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_email_Title"
+            style="@style/Title_Text_Semi_Bold_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:drawableStart="@drawable/ic_email"
+            android:drawablePadding="@dimen/_5sdp"
+            android:text="@string/email"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@id/image_profile"
+            app:layout_constraintTop_toBottomOf="@+id/divider2" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_Mail"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_7sdp"
+            android:gravity="center_vertical"
+            android:maxLines="2"
+            android:text="@{signatureModel.emailAddress}"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_email_Title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_name"
+            app:layout_constraintTop_toTopOf="@+id/tv_email_Title"
+            app:openEmailIntent="@{signatureModel.emailAddress}"
+            tools:text="@string/mikehussy114_gmail_com" />
+
+        <include
+            android:id="@+id/divider3"
+            layout="@layout/horizontal_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginHorizontal="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_Mail" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_address_Title"
+            style="@style/Title_Text_Semi_Bold_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:drawableStart="@drawable/ic_location_new"
+            android:drawablePadding="@dimen/_5sdp"
+            android:drawableTint="@color/gray_9d9d"
+            android:text="@string/address_sign"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@id/tv_email_Title"
+            app:layout_constraintTop_toBottomOf="@+id/divider3" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_Address"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_7sdp"
+            android:text="@{signatureModel.completeAddress}"
+            app:layout_constraintBottom_toTopOf="@+id/divider4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/tv_Mail"
+            app:layout_constraintTop_toBottomOf="@+id/divider3"
+            app:openGoogleMapsForNavigation="@{signatureModel.completeAddress}"
+            tools:text="address" />
+
+        <include
+            android:id="@+id/divider4"
+            layout="@layout/horizontal_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginHorizontal="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_Address" />
+
+        <include
+            android:id="@+id/imgSignature"
+            layout="@layout/sign_here_layout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_90sdp"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            app:layout_constraintTop_toBottomOf="@+id/divider4"
+            app:layout_constraintWidth_percent="0.8"
+            app:signatureModel="@{signatureModel}" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_Instruction2"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:layout_marginStart="@dimen/_3sdp"
+            android:drawableStart="@{signatureModel.isOTPVerified == true? @drawable/ic_step_completed:@drawable/ic_unverify}"
+            android:drawablePadding="@dimen/_6sdp"
+            android:gravity="center_vertical"
+            android:text="@{signatureModel.isOTPVerified == true? @string/otp_code_has_been_verified:@string/otp_code_has_not_been_verified}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/imgSignature"
+            app:layout_constraintTop_toBottomOf="@+id/imgSignature"
+            app:layout_constraintWidth_percent="0.8"
+            tools:drawableStart="@drawable/ic_step_completed"
+            tools:text="verification code not verified" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

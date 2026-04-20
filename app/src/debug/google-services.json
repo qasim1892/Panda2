@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "818766945831",
+    "project_id": "fp-1-7d612",
+    "storage_bucket": "fp-1-7d612.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818766945831:android:50f061d5e568e8a7c5f802",
+        "android_client_info": {
+          "package_name": "com.au.formpanda.debug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "818766945831-1gennb5cg5376fjo6g9p8d1lutnec7q1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.au.formpanda.debug",
+            "certificate_hash": "6fbd2394390f92b5567923877af368c489968c44"
+          }
+        },
+        {
+          "client_id": "818766945831-792iqdvs797ecqvim9mhiq3vc6sq4rd1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8VN7dcey3enNjQ-rrEqu0byQv4f2_eV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "818766945831-792iqdvs797ecqvim9mhiq3vc6sq4rd1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "818766945831-o7m5svs3rleuus85ucigujdbv2hln7l7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.au.formpanda.debug",
+                "app_store_id": "6733239609"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

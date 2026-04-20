@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation_main"
+    tools:ignore="InvalidNavigation">
+    <fragment
+        android:id="@+id/starterFragment"
+        android:name="com.au.formpanda.feature.starter.ui.StarterFragment"
+        android:label="StarterFragment">
+        <action
+            android:id="@+id/actionStarterFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+
+        <action
+            android:id="@+id/actionStarterFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.au.formpanda.feature.home.ui.HomeFragment"
+        android:label="HomeFragment">
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_notificationFragment"
+            app:destination="@id/notificationFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_activeDevicesDialog"
+            app:destination="@id/activeDevicesDialog" />
+        <action
+            android:id="@+id/action_homeFragment_to_dateRangePickerDialog"
+            app:destination="@id/dateRangePickerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_dashBoardFilterFragment"
+            app:destination="@id/dashBoardFilterFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_webViewDialogFragment"
+            app:destination="@id/webviewDialogFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_jobsFragment"
+            app:destination="@id/jobsFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_homeFragment_to_supportFragment"
+            app:destination="@id/supportFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_termsAndConditionFragment"
+            app:destination="@id/termsAndConditionFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.au.formpanda.feature.profile.ui.ProfileFragment"
+        android:label="ProfileFragment"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_signupFragment"
+            app:destination="@id/signupFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right"
+            app:popUpTo="@id/signupFragment"
+            app:popUpToInclusive="true" />
+        <argument
+            android:name="isHome"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <action
+            android:id="@+id/action_profileFragment_to_takeSelfiephoneFragment"
+            app:destination="@id/takeSelfiephoneFragment"
+            app:enterAnim="@anim/slide_up"
+            app:exitAnim="@anim/slide_down"
+            app:popEnterAnim="@anim/slide_up"
+            app:popExitAnim="@anim/slide_down" />
+        <action
+            android:id="@+id/action_profileFragment_to_signatureDialogFragment"
+            app:destination="@id/signatureDialogFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+        <action
+            android:id="@+id/action_profileFragment_to_licenseFragment"
+            app:destination="@id/licenseFragment"
+            app:enterAnim="@anim/slide_up"
+            app:exitAnim="@anim/slide_down"
+            app:popEnterAnim="@anim/slide_up"
+            app:popExitAnim="@anim/slide_down" />
+        <action
+            android:id="@+id/action_profileFragment_to_termsAndConditionFragment"
+            app:destination="@id/termsAndConditionFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_signatureFragment"
+            app:destination="@id/signatureFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+        <action
+            android:id="@+id/action_profileFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right"
+            app:popUpTo="@+id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.au.formpanda.feature.notification.ui.NotificationFragment"
+        android:label="NotificationFragment"
+        tools:layout="@layout/fragment_notification">
+        <argument
+            android:name="notificationList"
+            app:argType="com.au.formpanda.feature.notification.presentation.model.Notification[]" />
+    </fragment>
+    <dialog
+        android:id="@+id/activeDevicesDialog"
+        android:name="com.au.formpanda.feature.linkeddevices.ui.ActiveDevicesBottomSheet"
+        android:label="ActiveDevicesDialog"
+        tools:layout="@layout/dialog_active_devices" />
+    <dialog
+        android:id="@+id/dateRangePickerFragment"
+        android:name="com.au.formpanda.feature.home.ui.DateRangePickerFragment"
+        android:label="DateRangePickerFragment"
+        tools:layout="@layout/fragment_date_range_picker">
+        <argument
+            android:name="startDate"
+            app:argType="string" />
+        <argument
+            android:name="endDate"
+            app:argType="string" />
+    </dialog>
+    <dialog
+        android:id="@+id/dashBoardFilterFragment"
+        android:name="com.au.formpanda.feature.home.ui.filter.DashBoardFilterFragment"
+        android:label="DashBoardFilterFragment"
+        tools:layout="@layout/fragment_filter_dashboard" />
+    <fragment
+        android:id="@+id/termsAndConditionFragment"
+        android:name="com.au.formpanda.feature.termsandcondition.ui.TermsConditionFragment"
+        android:label="TermsAndConditionFragment">
+        <argument
+            android:name="isAccepted"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+    <dialog
+        android:id="@+id/webviewDialogFragment"
+        android:name="com.au.formpanda.feature.webview.ui.WebViewDialogFragment"
+        android:label="WebViewDialogFragment"
+        tools:layout="@layout/fragment_webview">
+        <argument
+            android:name="url"
+            app:argType="string" />
+    </dialog>
+    <dialog
+        android:id="@+id/signatureDialogFragment"
+        android:name="com.au.formpanda.feature.signature.ui.SignatureDialogFragment"
+        android:label="SignatureDialogFragment"
+        tools:layout="@layout/fragment_signature_dialog">
+
+        <action
+            android:id="@+id/action_signatureDialogFragment_to_signatureFragment"
+            app:destination="@id/signatureFragment" />
+    </dialog>
+    <dialog
+        android:id="@+id/licenseFragment"
+        android:name="com.au.formpanda.feature.license.ui.LicenseFragment"
+        android:label="licenseFragment"
+        tools:layout="@layout/fragment_license">
+
+        <action
+            android:id="@+id/action_licenseFragment_to_camera_or_gallery_bottomsheet"
+            app:destination="@id/cameraOrGalleryBottomSheet" />
+        <action
+            android:id="@+id/action_licenseFragment_to_cameraFragment"
+            app:destination="@id/cameraFragment" />
+        <argument
+            android:name="licenseId"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </dialog>
+    <dialog
+        android:id="@+id/takeSelfiephoneFragment"
+        android:name="com.au.formpanda.feature.profileselfie.ui.ProfileSelfieFragment"
+        android:label="TakeSelfiephoneFragment"
+        tools:layout="@layout/fragment_profile_selfie">
+        <action
+            android:id="@+id/action_profileSelfieFragment_to_cameraFragment"
+            app:destination="@id/cameraFragment" />
+    </dialog>
+    <fragment
+        android:id="@+id/jobsFragment"
+        android:name="com.au.formpanda.feature.job.ui.JobsFragment"
+        android:label="JobsFragment"
+        tools:layout="@layout/fragment_job">
+        <argument
+            android:name="jobId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="jobTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="jobVisitId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="jobVisitStatusId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_jobsFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right"
+            app:popUpTo="@id/jobsFragment"
+            app:popUpToInclusive="true">
+
+        </action>
+
+        <deepLink app:uri="formpanda://jobs/{jobId}?jobTypeId={jobTypeId}&amp;address={address}&amp;name={name}&amp;systemSize={systemSize}&amp;jobTypeName={jobTypeName}&amp;jobVisitId={jobVisitId}&amp;jobVisitStatusId={jobVisitStatusId}" />
+
+    </fragment>
+    <dialog
+        android:id="@+id/signatureFragment"
+        android:name="com.au.formpanda.feature.signature.ui.SignatureBottomSheet"
+        android:label="BottomSheetSignature"
+        tools:layout="@layout/bottomsheet_signature">
+        <argument
+            android:name="isOtpVerified"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isProfile"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isSignatureDetails"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="signatureTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="jobId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="templateId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="ClassTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="signatureTypeUserID"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="mobileNumber"
+            app:argType="string" />
+        <argument
+            android:name="isDesignModified"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isGridConnected"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isThirdGroup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isEmployee"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="gridConnectionTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </dialog>
+    <fragment
+        android:id="@+id/jobDetailFragment"
+        android:name="com.au.formpanda.feature.joboverview.ui.JobDetailFragment"
+        android:label="JobDetailFragment"
+        tools:layout="@layout/fragment_job_detail">
+        <action
+            android:id="@+id/action_jobDetailsFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/checklistFragment"
+        android:name="com.au.formpanda.feature.requirements.ui.ReqsFragment"
+        android:label="ChecklistFragment"
+        tools:layout="@layout/fragment_reqs">
+        <action
+            android:id="@+id/action_checklistFragment_to_currentChecklistFragment"
+            app:destination="@id/currentChecklistFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/checklistPhotosFragment"
+        android:name="com.au.formpanda.feature.reqsphotos.ui.ReqsActivePhotosFragment"
+        android:label="ChecklistPhotosFragment"
+        tools:layout="@layout/fragment_reqs_active_photos">
+        <action
+            android:id="@+id/action_checklistPhotosFragment_to_cameraFragment"
+            app:destination="@id/cameraFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/currentChecklistFragment"
+        android:name="com.au.formpanda.feature.requirements.ui.CurrentReqsFragment"
+        android:label="CurrentChecklistFragment"
+        tools:layout="@layout/fragment_current_reqs">
+
+        <action
+            android:id="@+id/action_currentReqFragment_to_selfieAnimFragment"
+            app:destination="@id/selfieAnimFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/signatureAndDetailsFragment"
+        android:name="com.au.formpanda.feature.signaturedetails.ui.SignatureAndDetailsFragment"
+        android:label="SignatureAndDetailsFragment"
+        tools:layout="@layout/fragment_signature_and_details">
+        <action
+            android:id="@+id/action_signatureAndDetailsFragment_to_signatureFragment"
+            app:destination="@id/signatureFragment" />
+        <action
+            android:id="@+id/action_signatureAndDetailsFragment_to_WrittenStatementFragment"
+            app:destination="@id/writtenStatementFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/supportFragment"
+        android:name="com.au.formpanda.feature.support.ui.SupportFragment"
+        android:label="SupportFragment"
+        tools:layout="@layout/fragment_support" />
+    <fragment
+        android:id="@+id/visitPhotoFragment"
+        android:name="com.au.formpanda.feature.reqsbarcodephoto.ui.ReqsActiveBarcodePhotosFragment"
+        android:label="fragment_visit_photo"
+        tools:layout="@layout/fragment_reqs_active_barcode_photos">
+        <action
+            android:id="@+id/action_reqsBarcodeFragment_to_ManualBarcodeFragment"
+            app:destination="@id/manualBarcodeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/visitBarcodeFragment"
+        android:name="com.au.formpanda.feature.reqsbarcode.ui.ReqsBarcodeFragment"
+        android:label="fragment_visit_barcode"
+        tools:layout="@layout/fragment_reqs_barcode" />
+    <dialog
+        android:id="@+id/reqsSelfieFragment"
+        android:name="com.au.formpanda.feature.reqsselfie.ui.ReqsSelfieFragment"
+        android:label="fragment_reqs_Selfie"
+        tools:layout="@layout/fragment_reqs_selfie">
+        <action
+            android:id="@+id/action_reqsSelfieFragment_to_cameraFragment"
+            app:destination="@id/cameraFragment" />
+    </dialog>
+    <dialog
+        android:id="@+id/selfieAnimFragment"
+        android:name="com.au.formpanda.feature.reqsselfie.ui.SelfieAnimFragment"
+        android:label="fragment_selfie_anim"
+        tools:layout="@layout/fragment_selfie_anim" />
+    <fragment
+        android:id="@+id/webviewFragment"
+        android:name="com.au.formpanda.feature.webview.ui.WebViewFormFragment"
+        android:label="webviewFragment">
+        <argument
+            android:name="url"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.au.formpanda.feature.login.ui.LoginFragment"
+        android:label="LoginFragment"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right"
+            app:popUpTo="@id/signupFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_forgotPasswordFragment"
+            app:destination="@id/forgotPasswordFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.au.formpanda.feature.forgotpassword.ui.ForgotPasswordFragment"
+        android:label="ForgotPasswordFragment"
+        tools:layout="@layout/fragment_forgot_password">
+        <action
+            android:id="@+id/action_forgotPasswordFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:launchSingleTop="true"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right"/>
+    </fragment>
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.au.formpanda.feature.signup.ui.SignupFragment"
+        android:label="SignupFragment"
+        tools:layout="@layout/fragment_signup">
+        <argument
+            android:name="isSignup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isSocialSignup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="userId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="email"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_signupFragment_self"
+            app:destination="@id/signupFragment" />
+        <action
+            android:id="@+id/action_signupFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+        <action
+            android:id="@+id/action_signupFragment_to_starter"
+            app:destination="@id/starterFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+        <action
+            android:id="@+id/action_signupFragment_to_webViewDialogFragment"
+            app:destination="@id/webviewDialogFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+    </fragment>
+    <dialog
+        android:id="@+id/cameraFragment"
+        android:name="com.au.formpanda.feature.camera.ui.CameraFragment"
+        android:label="CameraFragment">
+        <argument
+            android:name="frontCam"
+            android:defaultValue="false"
+            app:argType="boolean" />
+
+        <argument
+            android:name="isLicense"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </dialog>
+    <dialog
+        android:id="@+id/manualBarcodeFragment"
+        android:name="com.au.formpanda.dialog.BarcodeDialogFragment"
+        android:label="ManualBarcodeFragment">
+        <argument
+            android:name="SCAN_RESULT"
+            app:argType="string" />
+        <argument
+            android:name="isGallery"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="SCAN_IMAGE"
+            app:argType="string" />
+    </dialog>
+    <fragment
+        android:id="@+id/writtenStatementFragment"
+        android:name="com.au.formpanda.feature.writtenstatements.ui.WrittenStatementFragment"
+        android:label="fragment_dynamic_written_statement">
+        <action
+            android:id="@+id/action_WrittenStatementFragment_to_signatureFragment"
+            app:destination="@id/signatureFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+
+        <action
+            android:id="@+id/action_WrittenStatementFragment_to_webviewDialogFragment"
+            app:destination="@id/webviewDialogFragment"
+            app:enterAnim="@anim/slide_left"
+            app:exitAnim="@anim/wait_anim"
+            app:popEnterAnim="@anim/wait_anim"
+            app:popExitAnim="@anim/slide_right" />
+
+        <argument
+            android:name="isOtpVerified"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isProfile"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isSignatureDetails"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="isCes"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <argument
+            android:name="signatureTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="mobileNum"
+            app:argType="string" />
+        <argument
+            android:name="label"
+            app:argType="string" />
+        <argument
+            android:name="jobId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="jobTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="templateId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="ClassTypeId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="signatureTypeUserID"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+
+    </fragment>
+
+    <dialog
+        android:id="@+id/cameraOrGalleryBottomSheet"
+        android:name="com.au.formpanda.feature.license.ui.CameraOrGalleryBottomSheet"
+        android:label="CameraOrGalleryBottomSheet" />
+
+    <fragment
+        android:id="@+id/reqPhotosHostFragment"
+        android:name="com.au.formpanda.feature.reqsphotos.ui.ReqPhotosHostFragment"
+        android:label="ReqPhotos">
+    </fragment>
+
+    <fragment
+        android:id="@+id/reqsDeletedPhotosFragment"
+        android:name="com.au.formpanda.feature.reqsphotos.ui.ReqsDeletedPhotosFragment"
+        android:label="ReqsDeletedPhotosFragment"/>
+
+    <fragment
+        android:id="@+id/reqBarcodePhotosHostFragment"
+        android:name="com.au.formpanda.feature.reqsbarcodephoto.ui.ReqBarcodePhotosHostFragment"
+        android:label="ReqBarcodePhotosHostFragment" />
+    <fragment
+        android:id="@+id/reqsDeletedBarcodePhotosFragment"
+        android:name="com.au.formpanda.feature.reqsbarcodephoto.ui.ReqsDeletedBarcodePhotosFragment"
+        android:label="ReqsDeletedBarcodePhotosFragment" />
+
+</navigation>

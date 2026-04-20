@@ -1,0 +1,34 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.formPanda" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/primary_dark</item>
+        <!-- Status bar color. -->
+        <item name="colorSecondary">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+
+    </style>
+
+    <style name="Theme.formPanda" parent="Base.Theme.formPanda" />
+    <style name="Theme.formPanda.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="CustomCheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="colorPrimary">@color/primary</item>
+    </style>
+
+    <style name="AppDatePickerStyle" parent="Widget.MaterialComponents.MaterialCalendar">
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:textColorSecondary">#FFFFFF</item>
+        <item name="materialCalendarStyle">@style/CustomMaterialCalendar</item>
+    </style>
+
+    <style name="CustomMaterialCalendar" parent="Widget.MaterialComponents.MaterialCalendar">
+        <item name="rangeFillColor">@color/selected_date_range</item>
+    </style>
+</resources>

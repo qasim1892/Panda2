@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="line">
+    <stroke
+        android:width="@dimen/_1sdp"
+        android:color="#A5A8B0"
+        android:dashWidth="@dimen/_5sdp"
+        android:dashGap="@dimen/_4sdp" />
+</shape>

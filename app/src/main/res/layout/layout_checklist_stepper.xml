@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/stepperRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="ltr"
+        android:background="@color/white_f6">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgStep"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:gravity="center"
+            android:src="@drawable/ic_step_uncompleted"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/viewVertical"
+            android:layout_width="@dimen/_1sdp"
+            android:layout_height="0dp"
+            android:layout_marginVertical="@dimen/_2sdp"
+            android:background="@color/grey_b5"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/imgStep"
+            app:layout_constraintHeight_percent="0.76"
+            app:layout_constraintStart_toStartOf="@id/imgStep"
+            app:layout_constraintTop_toBottomOf="@+id/imgStep" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvHeading"
+            style="@style/Title_Text_Bold_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:text="@string/selfie"
+            android:textColor="@color/hint_color"
+            app:layout_constraintStart_toEndOf="@+id/imgStep"
+            app:layout_constraintTop_toTopOf="@id/imgStep" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvDatetime"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:text="@string/stepper_date_time"
+            android:textColor="@color/grey_98"
+            app:layout_constraintBottom_toBottomOf="@+id/tvHeading"
+            app:layout_constraintStart_toEndOf="@+id/tvHeading"
+            app:layout_constraintTop_toTopOf="@+id/tvHeading"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvDetails"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:paddingBottom="@dimen/_12sdp"
+            android:textColor="@color/hint_color"
+            app:layout_constraintStart_toEndOf="@+id/imgStep"
+            app:layout_constraintTop_toBottomOf="@+id/tvHeading"
+            app:layout_constraintWidth_percent=".75" />
+
+        <View
+            android:id="@+id/horizontal_view"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1sdp"
+            android:background="@drawable/horizontal_line"
+            android:backgroundTint="@color/grey_d1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tvDetails"
+            app:layout_constraintTop_toBottomOf="@+id/tvDetails" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:src="@drawable/ic_round_next"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvDatetime" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

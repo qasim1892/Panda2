@@ -1,0 +1,35 @@
+<!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="@dimen/_35sdp"
+    android:height="@dimen/_35sdp"
+    android:viewportWidth="50"
+    android:viewportHeight="50">
+    <path android:pathData="M25,25m-25,0a25,25 0,1 1,50 0a25,25 0,1 1,-50 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="25"
+                android:endY="50"
+                android:startX="25"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#53516D"
+                    android:offset="0" />
+                <item
+                    android:color="#53516D"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,22H29M21,26H27M31,17C31.796,17 32.559,17.316 33.121,17.879C33.684,18.441 34,19.204 34,20V28C34,28.796 33.684,29.559 33.121,30.121C32.559,30.684 31.796,31 31,31H26L21,34V31H19C18.204,31 17.441,30.684 16.879,30.121C16.316,29.559 16,28.796 16,28V20C16,19.204 16.316,18.441 16.879,17.879C17.441,17.316 18.204,17 19,17H31Z"
+        android:strokeWidth="2"
+        android:strokeColor="#ffffff"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

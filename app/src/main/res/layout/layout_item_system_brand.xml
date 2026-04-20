@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="brandModel"
+            type="com.au.formpanda.feature.joboverview.presentation.model.JobSystemBrand" />
+    </data>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_2sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:background="@color/white"
+            android:elevation="@dimen/_1sdp"
+            app:cardCornerRadius="@dimen/_12sdp"
+            app:cardElevation="@dimen/_1sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constrainOwner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:paddingTop="@dimen/_5sdp"
+                android:paddingBottom="@dimen/_7sdp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/img_dot"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_10sdp"
+                    android:gravity="center_vertical"
+                    android:src="@drawable/ic_gradient_dot"
+                    app:layout_constraintBottom_toBottomOf="@id/img_solar"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/img_solar" />
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/img_solar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:src="@drawable/ic_solar"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_solar"
+                    style="@style/Title_Text_Bold_12sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_10sdp"
+                    android:gravity="center_vertical"
+                    android:text="@string/system_brand"
+                    app:layout_constraintBottom_toBottomOf="@id/img_solar"
+                    app:layout_constraintStart_toEndOf="@+id/img_solar"
+                    app:layout_constraintTop_toTopOf="@+id/img_solar" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_brand_name_title"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_10sdp"
+                    android:layout_marginStart="@dimen/_minus5sdp"
+                    android:drawableStart="@drawable/ic_direction_arrow"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:gravity="center_vertical|start"
+                    android:text="@string/brand_name"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="@id/tv_solar"
+                    app:layout_constraintTop_toBottomOf="@id/tv_solar" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_brand_name"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_3sdp"
+                    android:text="@{brandModel.brand}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toEndOf="@id/tv_brand_name_title"
+                    app:layout_constraintTop_toTopOf="@id/tv_brand_name_title"
+                    tools:text="@string/lorem_ipsum" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_model_title"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_minus5sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:drawableStart="@drawable/ic_direction_arrow"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:gravity="center_vertical|start"
+                    android:text="@string/model_no"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="@id/tv_solar"
+                    app:layout_constraintTop_toBottomOf="@id/tv_brand_name" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_model"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical|start"
+                    android:text="@{brandModel.model}"
+                    android:layout_marginVertical="@dimen/_3sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    tools:text="@string/lorem_ipsum"
+                    app:layout_constraintStart_toStartOf="@id/tv_brand_name"
+                    app:layout_constraintTop_toTopOf="@id/tv_model_title" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_quantity_title"
+                    style="@style/Title_Text_Semi_Bold_10sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_minus5sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:drawableStart="@drawable/ic_direction_arrow"
+                    android:drawablePadding="@dimen/_3sdp"
+                    android:gravity="center_vertical|start"
+                    android:text="@string/quantity"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="@id/tv_solar"
+                    app:layout_constraintTop_toBottomOf="@id/tv_model" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tv_quantity"
+                    style="@style/Text_Normal_10sp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    setText="@{brandModel.numberOfPanel}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    android:layout_marginVertical="@dimen/_3sdp"
+                    app:layout_constraintStart_toStartOf="@id/tv_brand_name"
+                    app:layout_constraintTop_toTopOf="@id/tv_quantity_title"
+                    tools:text="@string/lorem_ipsum" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

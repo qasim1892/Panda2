@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/navigation_overview"
+        android:icon="@drawable/ic_details"
+        android:title="@string/overview"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/navigation_reqs"
+        android:icon="@drawable/ic_checklist"
+        android:title="@string/requirements"
+        app:showAsAction="ifRoom" />
+
+
+    <item
+        android:id="@+id/navigation_ref"
+        android:icon="@drawable/ic_ref"
+        android:title="@string/resource"
+        app:showAsAction="always" />
+</menu>

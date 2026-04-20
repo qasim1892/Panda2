@@ -1,0 +1,23 @@
+<!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/_33sdp"
+    android:height="@dimen/_33sdp"
+    android:viewportWidth="29"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M7.011,21.581C0,22.051 0,28.619 0,31.903V5.938C0,3.176 2.239,0.938 5,0.938H28.978C21.967,1.407 21.032,6.255 20.565,8.914C18.75,19.236 11.715,21.267 7.011,21.581Z" />
+    <group>
+        <clip-path android:pathData="M2.805,3.753h13.087v13.137h-13.087z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M10.75,4.381C9.827,4.168 8.869,4.168 7.946,4.381M6.16,5.132C5.759,5.382 5.386,5.674 5.048,6.005C4.719,6.344 4.427,6.719 4.179,7.121M3.431,8.914C3.219,9.84 3.219,10.802 3.431,11.729M4.179,13.521C4.427,13.924 4.719,14.298 5.048,14.637C5.386,14.968 5.759,15.26 6.16,15.51M7.946,16.261C8.869,16.474 9.827,16.474 10.75,16.261M12.535,15.51C12.936,15.26 13.309,14.968 13.648,14.637C13.977,14.298 14.268,13.924 14.517,13.521M15.265,11.729C15.477,10.802 15.477,9.84 15.265,8.914M14.517,7.121C14.268,6.719 13.977,6.344 13.648,6.005C13.309,5.674 12.936,5.382 12.535,5.132"
+            android:strokeWidth="1"
+            android:strokeColor="@color/primary"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

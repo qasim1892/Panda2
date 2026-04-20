@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="isTablet"
+            type="Boolean" />
+        <variable
+            name="adapter"
+            type="com.au.formpanda.feature.home.ui.adapter.CalendarAdapter" />
+    </data>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_calendar_picker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/rv_horizontal_calendar"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/_4sdp"
+            android:src="@drawable/icon_calendar" />
+
+        <View
+            android:id="@+id/v_divider"
+            android:layout_width="1.5dp"
+            android:layout_height="@dimen/_60sdp"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:layout_alignTop="@+id/rv_horizontal_calendar"
+            android:layout_alignBottom="@id/rv_horizontal_calendar"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:layout_toEndOf="@id/img_calendar_picker"
+            android:background="@color/grey_e8e8"
+            android:paddingVertical="@dimen/_3sdp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_horizontal_calendar"
+            setLinearHorizontalAdapter="@{adapter}"
+            setRecyclerViewLayoutManager="@{isTablet}"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/v_divider"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:orientation="horizontal"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="7"
+            tools:listitem="@layout/layout_calendar_item" />
+
+    </RelativeLayout>
+</layout>

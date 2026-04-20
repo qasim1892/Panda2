@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="typeName"
+            type="String" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/root_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_2sdp"
+        android:background="@drawable/rect_get_sign_border"
+        android:clickable="true"
+        android:focusable="true"
+        android:layoutDirection="ltr"
+        android:paddingHorizontal="@dimen/_7sdp">
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/rb_email_sms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_mail_sms"
+            style="@style/Title_Text_Semi_Bold_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@{typeName}"
+            android:layout_marginStart="@dimen/_minus10sdp"
+            app:layout_constraintBottom_toBottomOf="@+id/rb_email_sms"
+            app:layout_constraintStart_toEndOf="@+id/rb_email_sms"
+            app:layout_constraintTop_toTopOf="@+id/rb_email_sms"
+            tools:text="SMS" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imv_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_mail_sign"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_mail_sms"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tv_mail_sms" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

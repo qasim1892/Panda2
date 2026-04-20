@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout>
+
+    <data>
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:elevation="@dimen/_5sdp"
+        android:layoutDirection="ltr"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_camera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:layout_marginVertical="@dimen/_7sdp"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:background="@drawable/ic_camera_circle"
+            android:contentDescription="@string/upload_button"
+            android:elevation="@dimen/_10sdp"
+            android:shadowRadius="@integer/material_motion_duration_long_1"
+            app:layout_constraintBottom_toTopOf="@+id/txt_camera"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txt_camera"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:elevation="@dimen/_10sdp"
+            android:shadowRadius="@integer/material_motion_duration_long_1"
+            android:text="@string/camera"
+            android:textColor="@color/grey_3a"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_camera"
+            app:layout_constraintStart_toStartOf="@+id/tv_camera" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_upload"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:layout_marginVertical="@dimen/_7sdp"
+            android:background="@drawable/ic_upload_circle"
+            android:contentDescription="@string/upload_button"
+            android:elevation="@dimen/_10sdp"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:shadowRadius="@integer/material_motion_duration_long_1"
+            app:layout_constraintBottom_toTopOf="@+id/txt_camera"
+            app:layout_constraintEnd_toStartOf="@id/tv_camera" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txt_upload"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:elevation="@dimen/_10sdp"
+            android:shadowRadius="@integer/material_motion_duration_long_1"
+            android:text="@string/upload"
+            android:textColor="@color/grey_3a"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tv_upload"
+            app:layout_constraintStart_toStartOf="@+id/tv_upload" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

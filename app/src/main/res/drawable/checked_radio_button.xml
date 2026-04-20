@@ -1,0 +1,16 @@
+<!--
+  ~ Copyright (c) 2024 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/_18sdp"
+    android:height="@dimen/_18sdp"
+    android:viewportWidth="19"
+    android:viewportHeight="19">
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M9.083,0.083C4.133,0.083 0.083,4.133 0.083,9.083C0.083,14.033 4.133,18.083 9.083,18.083C14.033,18.083 18.083,14.033 18.083,9.083C18.083,4.133 14.033,0.083 9.083,0.083ZM7.283,13.583L3.153,9.452L4.422,8.183L7.283,11.036L13.583,5.033L14.852,6.311L7.283,13.583Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M7.283,13.583L3.153,9.452L4.422,8.183L7.283,11.036L13.583,5.033L14.852,6.311L7.283,13.583Z" />
+</vector>

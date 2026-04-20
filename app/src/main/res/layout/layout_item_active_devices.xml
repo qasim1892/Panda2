@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="deviceModel"
+            type="com.au.formpanda.feature.linkeddevices.presentation.model.ActiveDeviceResponse" />
+    </data>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginVertical="@dimen/_8sdp"
+        android:background="@color/white"
+        android:elevation="@dimen/_2sdp"
+        app:cardCornerRadius="@dimen/_16sdp"
+        app:cardElevation="@dimen/_2sdp"
+        app:strokeColor="@color/grey_74">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            android:layout_gravity="center_vertical"
+            android:paddingHorizontal="@dimen/_6sdp"
+            android:paddingVertical="@dimen/_10sdp">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgDevice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:src="@drawable/ic_android"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDeviceName"
+                style="@style/Title_Text_Bold_10sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_6sdp"
+                android:layout_marginVertical="@dimen/_3sdp"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:text="@{deviceModel.deviceName}"
+                app:layout_constraintStart_toEndOf="@+id/imgDevice"
+                app:layout_constraintTop_toTopOf="@+id/imgDevice"
+                tools:text="Samsung S24 Ultra 2025 1-24 abc ded deade" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDeviceVersion"
+                style="@style/Text_Normal_10sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="bottom"
+                android:textColor="@color/black"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:text="@{deviceModel.version}"
+                app:layout_constraintBottom_toBottomOf="@+id/tvDeviceName"
+                app:layout_constraintStart_toEndOf="@+id/tvDeviceName"
+                app:layout_constraintTop_toTopOf="@+id/tvDeviceName"
+                tools:text="App version 12.8.6" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDesc"
+                style="@style/Text_Normal_10sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:drawableStart="@drawable/ic_gradient_dot"
+                android:drawablePadding="@dimen/_7sdp"
+                android:textColor="@color/grey_53"
+                android:text="@{deviceModel.deviceInfo}"
+                app:layout_constraintStart_toStartOf="@+id/tvDeviceName"
+                app:layout_constraintTop_toBottomOf="@id/tvDeviceName"
+                app:layout_constraintWidth_percent=".75"
+                tools:text="OPPO CPH2165 Android - 12.0" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvLastLoginTitle"
+                style="@style/Title_Text_Bold_10sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:textColor="@color/black"
+                android:maxLines="1"
+                android:maxLength="14"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:drawableStart="@drawable/ic_clock"
+                app:layout_constraintStart_toStartOf="@id/tvDesc"
+                app:layout_constraintTop_toBottomOf="@id/tvDesc"
+                app:layout_constraintWidth_percent=".75" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvLastLoginDesc"
+                style="@style/Text_Normal_10sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:text="@{deviceModel.dateTime}"
+                app:layout_constraintStart_toEndOf="@+id/tvLastLoginTitle"
+                app:layout_constraintTop_toTopOf="@id/tvLastLoginTitle"
+                app:layout_constraintBottom_toBottomOf="@id/tvLastLoginTitle"
+                tools:text="16/04/2025 9:59:00 AM" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgNext"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_3sdp"
+                android:src="@drawable/device_logout"
+                android:textColor="@color/black"
+                android:layout_marginVertical="@dimen/_15sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                 />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</layout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+
+<!-- res/drawable/rounded_shape.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/green_color_f1" /> <!-- Set the background color -->
+    <stroke
+        android:width="@dimen/_1sdp"
+        android:color="@color/steel_blue" />
+</shape>

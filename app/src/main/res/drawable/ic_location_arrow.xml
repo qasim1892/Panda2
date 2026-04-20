@@ -1,0 +1,14 @@
+<!--
+  ~ Copyright (c) 2024 Qasim Abbasi
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/_25sdp"
+    android:height="@dimen/_25sdp"
+    android:viewportWidth="25"
+    android:viewportHeight="25">
+    <path
+        android:fillColor="@color/primary"
+        android:fillType="evenOdd"
+        android:pathData="M14.45,24.5V10.786H0.75L24.75,0.5L14.45,24.5Z" />
+</vector>

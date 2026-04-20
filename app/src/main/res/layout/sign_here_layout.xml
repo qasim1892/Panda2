@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="signatureModel"
+            type="com.au.formpanda.feature.signaturedetails.presentation.model.Signature" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mainConstraint"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_100sdp"
+        android:layoutDirection="ltr"
+        android:background="@drawable/bg_signature">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_sign"
+            loadFilePreview="@{signatureModel.loadSignatureImage}"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_60sdp"
+            android:layout_marginVertical="@dimen/_2sdp"
+            android:adjustViewBounds="true"
+            app:signatureBackground="@{signatureModel.loadSignatureImage}"
+            android:contentDescription="@string/sign_here"
+            android:scaleType="centerInside"
+            app:layout_constraintBaseline_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@+id/divider1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="1.0"
+            app:layout_constraintWidth_percent="0.5" />
+
+        <include
+            android:id="@+id/divider1"
+            layout="@layout/horizontal_divider"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/_1sdp"
+            app:layout_constraintEnd_toEndOf="@+id/img_sign"
+            app:layout_constraintStart_toStartOf="@+id/img_sign"
+            app:layout_constraintTop_toBottomOf="@+id/img_sign" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/Text_Normal_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/ic_sign_pen"
+            android:drawablePadding="@dimen/_3sdp"
+            android:paddingVertical="@dimen/_3sdp"
+            android:text="@string/signature"
+            android:textColor="@color/gray_9393"
+            app:layout_constraintEnd_toEndOf="@id/divider1"
+            app:layout_constraintStart_toStartOf="@+id/divider1"
+            app:layout_constraintTop_toBottomOf="@+id/divider1" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

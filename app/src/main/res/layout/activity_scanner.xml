@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="scannedNum"
+            type="String" />
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:fitsSystemWindows="true"
+        android:layoutDirection="ltr"
+        tools:context=".feature.scanner.ui.ScannerActivity">
+
+        <com.barkoder.BarkoderView
+            android:id="@+id/barkoderView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="1.0" />
+
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/imgBackButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/image_back_button"
+            android:onClick="@{(v) ->clickListener.onClick(v)}"
+            android:src="@drawable/ic_back_circle"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/barkoderView"
+            app:layout_constraintVertical_bias="0.39" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/imgFlashButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/flashLight"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:src="@drawable/camera_flash"
+            app:layout_constraintBottom_toBottomOf="@+id/imgBackButton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/imgBackButton" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/Text_Normal_12sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:layout_marginVertical="@dimen/_10sdp"
+            android:gravity="center_horizontal"
+            android:text="@string/hold_steady"
+            android:textColor="@color/red"
+            app:layout_constraintBottom_toTopOf="@+id/scanModeToggle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/Text_Normal_16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:gravity="center_horizontal"
+            android:text="@{scannedNum}"
+            android:textColor="@color/white_light_dark"
+            app:layout_constraintBottom_toBottomOf="@+id/imgFlashButton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.93"
+            app:layout_constraintStart_toEndOf="@+id/imgFlashButton"
+            app:layout_constraintTop_toTopOf="@+id/imgFlashButton"
+            tools:text="10/5"
+            tools:textColor="@color/black" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/scanModeToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:background="@drawable/scan_bg"
+            android:textAllCaps="false"
+            android:textOff="@string/barcode"
+            android:textOn="@string/qr_code"
+            android:textSize="@dimen/_12ssp"
+            android:thumb="@drawable/thumb_selector"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:showText="true"
+            app:switchTextAppearance="@style/SwitchTextAppearance"
+            app:thumbTextPadding="@dimen/_5sdp"
+            app:thumbTint="@color/primary_light_dark" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

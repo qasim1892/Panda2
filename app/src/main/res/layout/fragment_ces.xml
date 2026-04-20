@@ -1,0 +1,884 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2024 Qasim Abbasi
+  -->
+<layout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="signature"
+            type="String" />
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/layout_header"
+            layout="@layout/header_secondary"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:paddingBottom="@dimen/_15sdp"
+            app:layout_constraintBottom_toTopOf="@+id/guideline"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent=".13" />
+
+        <com.au.formpanda.custemviews.CustomScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_margin="@dimen/_6sdp"
+            android:background="@drawable/ces_form_border"
+            app:layout_constraintBottom_toTopOf="@+id/layout_buttons"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/guideline">
+
+            <com.au.formpanda.custemviews.CustomConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_8sdp">
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputTitle"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.95"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/guideline"
+                app:layout_constraintWidth_percent="0.3" />
+            <View
+                android:id="@+id/view_hori_line"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:background="@color/black"
+                app:layout_constraintWidth_percent="0.93"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginVertical="@dimen/_2sdp"
+                app:layout_constraintTop_toBottomOf="@+id/inputTitle" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_certificate"
+                style="@style/Title_Text_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:text="@string/certificate_of"
+                app:layout_constraintStart_toStartOf="@+id/view_hori_line"
+                app:layout_constraintTop_toBottomOf="@+id/view_hori_line" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_certificate_instruction"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:layout_marginHorizontal="@dimen/_14sdp"
+                android:text="@string/plz_mark_relevant_checkbox"
+                app:layout_constraintEnd_toEndOf="@+id/tv_certificate"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/tv_certificate"
+                app:layout_constraintWidth_percent="0.27" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/checkboxTestingCompliance"
+                android:layout_width="@dimen/_12sdp"
+                android:layout_height="@dimen/_12sdp"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:background="@android:color/transparent"
+                android:button="@drawable/form_selector"
+                android:layout_marginTop="@dimen/_2sdp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toEndOf="@+id/tv_certificate"
+                app:layout_constraintBottom_toBottomOf="@+id/tvTestingCompliance"
+                app:layout_constraintTop_toTopOf="@+id/tvTestingCompliance" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTestingCompliance"
+                style="@style/Title_Text_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:text="@string/testing_compliance"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:gravity="center_vertical"
+                app:layout_constraintStart_toEndOf="@+id/checkboxTestingCompliance"
+                app:layout_constraintTop_toBottomOf="@+id/view_hori_line" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTestingComplianceInstruction"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/issue_in_accordance_s227"
+                app:layout_constraintStart_toStartOf="@+id/tvTestingCompliance"
+                app:layout_constraintTop_toBottomOf="@+id/tvTestingCompliance"
+                app:layout_constraintWidth_percent="0.27" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/tvElectricalInstallation"
+                style="@style/Title_Text_Bold_10sp"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="-10dp"
+                app:layout_constraintBottom_toBottomOf="@+id/tvTestingCompliance"
+                android:src="@drawable/electrical_installation"
+                app:layout_constraintStart_toEndOf="@+id/tvTestingComplianceInstruction"
+                app:layout_constraintTop_toTopOf="@+id/checkboxTestingCompliance"
+                 />
+
+
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/checkboxTestingSafety"
+                android:layout_width="@dimen/_12sdp"
+                android:layout_height="@dimen/_12sdp"
+                android:layout_marginTop="@dimen/_6sdp"
+                android:background="@android:color/transparent"
+                android:button="@drawable/form_selector"
+                android:textColor="@color/black"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/checkboxTestingCompliance"
+                app:layout_constraintTop_toBottomOf="@+id/tvTestingComplianceInstruction" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTestingSafety"
+                style="@style/Title_Text_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/testing_safety"
+                android:layout_marginStart="@dimen/_2sdp"
+                android:layout_marginTop="-4dp"
+                app:layout_constraintStart_toEndOf="@+id/checkboxTestingSafety"
+                app:layout_constraintTop_toTopOf="@+id/checkboxTestingSafety"
+                app:layout_constraintWidth_percent="0.27" />
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/tvElectricalEquipment"
+                style="@style/Title_Text_Bold_10sp"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/electrical_equipment"
+                app:layout_constraintBottom_toBottomOf="@+id/tvTestingSafety"
+                app:layout_constraintStart_toEndOf="@+id/tvTestingComplianceInstruction"
+                app:layout_constraintTop_toTopOf="@+id/tvTestingSafety"
+                android:layout_marginStart="-10dp"
+                app:layout_constraintWidth_percent="0.27" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTestingComplianceSafety"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/issue_in_accordance_s28"
+                app:layout_constraintStart_toStartOf="@+id/tvTestingSafety"
+                app:layout_constraintTop_toBottomOf="@+id/tvTestingSafety"
+                app:layout_constraintWidth_percent="0.27" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_worked_perform"
+                style="@style/Title_Text_Semi_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/work_perform"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/tvTestingComplianceSafety"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvName"
+                style="@style/Title_Text_Semi_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/name_ces"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:layout_constraintStart_toStartOf="@+id/tv_worked_perform"
+                app:layout_constraintTop_toBottomOf="@+id/tv_worked_perform"
+                />
+
+            <include
+                android:id="@+id/inputName"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_4sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/tvName"
+                app:layout_constraintStart_toEndOf="@+id/tvName"
+                app:layout_constraintTop_toTopOf="@+id/tvName"
+                app:layout_constraintWidth_percent="0.13" />
+
+            <View
+                android:id="@+id/viewTitle"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="@+id/inputName"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="@+id/inputName"
+                app:layout_constraintTop_toBottomOf="@+id/inputName"
+                app:layout_constraintWidth_percent="0.13" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTitle"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/title_ces_form"
+                app:layout_constraintEnd_toEndOf="@+id/viewTitle"
+                app:layout_constraintHorizontal_bias="0.13"
+                app:layout_constraintStart_toStartOf="@+id/viewTitle"
+                app:layout_constraintTop_toBottomOf="@+id/viewTitle" />
+
+
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputGivenName"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_8sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/inputName"
+                app:layout_constraintStart_toEndOf="@+id/inputName"
+                app:layout_constraintTop_toTopOf="@+id/inputName"
+                app:layout_constraintWidth_percent="0.25" />
+
+            <View
+                android:id="@+id/viewGivenName"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:background="@color/black"
+                app:layout_constraintWidth_percent="0.25"
+                app:layout_constraintStart_toStartOf="@+id/inputGivenName"
+                app:layout_constraintEnd_toEndOf="@+id/inputGivenName"
+                android:layout_marginVertical="@dimen/_2sdp"
+                app:layout_constraintTop_toBottomOf="@+id/inputGivenName"/>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvGivenName"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/given_name_s"
+                app:layout_constraintEnd_toEndOf="@+id/viewGivenName"
+                app:layout_constraintHorizontal_bias="0.11"
+                app:layout_constraintStart_toStartOf="@+id/viewGivenName"
+                app:layout_constraintTop_toBottomOf="@+id/viewGivenName" />
+
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputSurName"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_15sdp"
+                android:layout_marginStart="@dimen/_8sdp"
+                app:layout_constraintStart_toEndOf="@+id/inputGivenName"
+                app:layout_constraintTop_toTopOf="@+id/inputGivenName"
+                app:layout_constraintBottom_toBottomOf="@+id/inputGivenName"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <View
+                android:id="@+id/viewSurName"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:background="@color/black"
+                app:layout_constraintStart_toStartOf="@+id/inputSurName"
+                app:layout_constraintEnd_toEndOf="@+id/inputSurName"
+                android:layout_marginVertical="@dimen/_2sdp"
+                app:layout_constraintTop_toBottomOf="@+id/inputSurName"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvSurName"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/surname"
+                app:layout_constraintEnd_toEndOf="@+id/viewSurName"
+                app:layout_constraintHorizontal_bias="0.11"
+                app:layout_constraintStart_toStartOf="@+id/viewSurName"
+                app:layout_constraintTop_toBottomOf="@+id/viewSurName" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvAddress"
+                style="@style/Title_Text_Semi_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/address_ces_from"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/tvSurName"
+                />
+
+            <include
+                android:id="@+id/inputAddress"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tvAddress"
+                app:layout_constraintTop_toBottomOf="@+id/tvAddress" />
+
+            <View
+                android:id="@+id/viewAddress"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:background="@color/black"
+                app:layout_constraintStart_toStartOf="@+id/inputAddress"
+                app:layout_constraintEnd_toEndOf="@+id/inputAddress"
+                android:layout_marginVertical="@dimen/_2sdp"
+                app:layout_constraintTop_toBottomOf="@+id/inputAddress"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvStreet"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/street"
+                app:layout_constraintEnd_toEndOf="@+id/viewAddress"
+                app:layout_constraintHorizontal_bias="0.02"
+                app:layout_constraintStart_toStartOf="@+id/viewAddress"
+                app:layout_constraintTop_toBottomOf="@+id/viewAddress" />
+
+            <include
+                android:id="@+id/inputTown"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:layout_constraintStart_toStartOf="@+id/inputAddress"
+                app:layout_constraintTop_toBottomOf="@+id/tvStreet"
+                app:layout_constraintWidth_percent="0.5" />
+
+            <View
+                android:id="@+id/viewTown"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:background="@color/black"
+                app:layout_constraintStart_toStartOf="@+id/inputTown"
+                app:layout_constraintEnd_toEndOf="@+id/inputTown"
+                android:layout_marginVertical="@dimen/_2sdp"
+                app:layout_constraintTop_toBottomOf="@+id/inputTown"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTown"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/suburb_town"
+                app:layout_constraintEnd_toEndOf="@+id/viewTown"
+                app:layout_constraintHorizontal_bias="0.02"
+                app:layout_constraintStart_toStartOf="@+id/viewTown"
+                app:layout_constraintTop_toBottomOf="@+id/viewTown" />
+
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputPostCode"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_8sdp"
+                app:layout_constraintStart_toEndOf="@+id/inputTown"
+                app:layout_constraintTop_toTopOf="@+id/inputTown"
+                app:layout_constraintBottom_toBottomOf="@+id/inputTown"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <View
+                android:id="@+id/viewPostCode"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="@+id/inputPostCode"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/inputPostCode"
+                app:layout_constraintTop_toBottomOf="@+id/inputPostCode" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvPostalCode"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/postal_code"
+                app:layout_constraintEnd_toEndOf="@+id/viewPostCode"
+                app:layout_constraintHorizontal_bias="0.03"
+                app:layout_constraintStart_toStartOf="@+id/viewPostCode"
+                app:layout_constraintTop_toBottomOf="@+id/viewPostCode" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvElectricInstallation"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/electrical_installation_equipment_tested"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/tvPostalCode"
+                />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_ElectricInstallationInstruction"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:text="@string/please_include_site_address_for_electrical_installation_work_if_different_from_above"
+                app:layout_constraintStart_toEndOf="@+id/tvElectricInstallation"
+                app:layout_constraintTop_toTopOf="@+id/tvElectricInstallation"
+                app:layout_constraintBottom_toBottomOf="@+id/tvElectricInstallation"
+                app:layout_constraintEnd_toEndOf="parent" />
+            <include
+                android:id="@+id/input_inverter_amount"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:layout_constraintStart_toStartOf="@+id/input_electricalInstallation"
+                app:layout_constraintTop_toBottomOf="@+id/input_electricalInstallation"
+                app:layout_constraintWidth_percent="0.13" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/img_inverter"
+                android:layout_width="@dimen/_15sdp"
+                android:layout_height="@dimen/_15sdp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_selected_cross"
+                android:layout_marginStart="@dimen/_4sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/input_inverter_amount"
+                app:layout_constraintStart_toEndOf="@+id/input_inverter_amount"
+                app:layout_constraintTop_toTopOf="@+id/input_inverter_amount"
+                />
+
+            <include
+                android:id="@+id/input_inverter"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_4sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/img_inverter"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toEndOf="@+id/img_inverter"
+                app:layout_constraintTop_toTopOf="@+id/img_inverter" />
+
+
+
+            <include
+                android:id="@+id/input_panel_amount"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:layout_constraintStart_toStartOf="@+id/input_inverter_amount"
+                app:layout_constraintTop_toBottomOf="@+id/input_inverter_amount"
+                app:layout_constraintWidth_percent="0.13" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/img_pannel"
+                android:layout_width="@dimen/_15sdp"
+                android:layout_height="@dimen/_15sdp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_selected_cross"
+                android:layout_marginStart="@dimen/_4sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/input_panel_amount"
+                app:layout_constraintStart_toEndOf="@+id/input_panel_amount"
+                app:layout_constraintTop_toTopOf="@+id/input_panel_amount"
+                />
+
+            <include
+                android:id="@+id/input_panel"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_4sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/img_pannel"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toEndOf="@+id/img_pannel"
+                app:layout_constraintTop_toTopOf="@+id/img_pannel" />
+
+            <include
+                android:id="@+id/input_electricalInstallation"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:layout_constraintEnd_toEndOf="@+id/inputSurName"
+                app:layout_constraintStart_toStartOf="@+id/tvElectricInstallation"
+                app:layout_constraintTop_toBottomOf="@+id/tvElectricInstallation" />
+
+            <include
+                android:id="@+id/input_equipmentTestedDetail"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_marginTop="@dimen/_4sdp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/input_panel_amount"
+                app:layout_constraintTop_toBottomOf="@+id/input_panel_amount" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDateOfTest"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/date_of_test"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/input_equipmentTestedDetail"
+                />
+            <include
+                layout="@layout/custom_textview"
+                android:id="@+id/inputDateOfTest"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:onClick="@{(v)-> clickListener.onClick(v)}"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_2sdp"
+                app:layout_constraintStart_toEndOf="@+id/tvDateOfTest"
+                app:layout_constraintTop_toTopOf="@+id/tvDateOfTest"
+                app:layout_constraintBottom_toBottomOf="@+id/tvDateOfTest"
+                app:layout_constraintWidth_percent="0.25" />
+
+            <View
+                android:id="@+id/view_dateOfTest"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="@+id/inputDateOfTest"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="@+id/inputDateOfTest"
+                app:layout_constraintTop_toBottomOf="@+id/inputDateOfTest"
+                />
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvLicenseNumber"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/electrical_contract_license_number"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toEndOf="@+id/inputDateOfTest"
+                app:layout_constraintTop_toBottomOf="@+id/input_equipmentTestedDetail"
+                />
+
+            <include
+                android:id="@+id/inputLicenseNumber"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_edittext"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_2sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/tvLicenseNumber"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tvLicenseNumber"
+                app:layout_constraintTop_toTopOf="@+id/tvLicenseNumber"
+                 />
+            <View
+                android:id="@+id/viewLicenseNumber"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="@+id/inputLicenseNumber"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="@+id/inputLicenseNumber"
+                app:layout_constraintTop_toBottomOf="@+id/inputLicenseNumber"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvContractorLicense"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/name_on_contractor_license"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toStartOf="@+id/tvDateOfTest"
+                app:layout_constraintTop_toBottomOf="@+id/viewLicenseNumber"
+                />
+
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputContractorName"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/tvContractorLicense"
+                app:layout_constraintStart_toEndOf="@+id/tvContractorLicense"
+                app:layout_constraintTop_toTopOf="@+id/tvContractorLicense"
+                app:layout_constraintEnd_toEndOf="parent" />
+            <View
+                android:id="@+id/viewContractorLicense"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/inputContractorName"
+                app:layout_constraintTop_toBottomOf="@+id/inputContractorName" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvContractorPhoneNo"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/electrical_contractor_phone_number"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toStartOf="@+id/tvContractorLicense"
+                app:layout_constraintTop_toBottomOf="@+id/viewContractorLicense"
+                />
+
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputContractorPhoneNo"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                app:layout_constraintStart_toEndOf="@+id/tvContractorPhoneNo"
+                app:layout_constraintTop_toTopOf="@+id/tvContractorPhoneNo"
+                app:layout_constraintBottom_toBottomOf="@+id/tvContractorPhoneNo"
+                app:layout_constraintEnd_toEndOf="parent" />
+            <View
+                android:id="@+id/viewContractorPhoNumber"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="@+id/inputContractorPhoneNo"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/inputContractorPhoneNo"
+                app:layout_constraintTop_toBottomOf="@+id/inputContractorPhoneNo"
+                app:layout_constraintWidth_percent="0.6" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvElectricalInstallationDetail"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="@string/electrical_installation_detail"
+                app:layout_constraintEnd_toEndOf="@+id/input_equipmentTestedDetail"
+                app:layout_constraintStart_toStartOf="@+id/tvContractorLicense"
+                app:layout_constraintTop_toBottomOf="@+id/viewContractorPhoNumber" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvElectricalEquipmentDetail"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="@string/electrical_equipment_detail"
+                app:layout_constraintEnd_toEndOf="@+id/input_equipmentTestedDetail"
+                app:layout_constraintStart_toStartOf="@+id/tvContractorLicense"
+                app:layout_constraintTop_toBottomOf="@+id/tvElectricalInstallationDetail" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvNamePerformedElectricalWork"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/name"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/tvElectricalEquipmentDetail"
+                />
+            <include
+                layout="@layout/custom_edittext"
+                android:id="@+id/inputNamePerformedElectricalWork"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_marginStart="@dimen/_4sdp"
+                app:layout_constraintStart_toEndOf="@+id/tvNamePerformedElectricalWork"
+                app:layout_constraintTop_toTopOf="@+id/tvNamePerformedElectricalWork"
+                app:layout_constraintBottom_toBottomOf="@+id/tvNamePerformedElectricalWork"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <View
+                android:id="@+id/viewNamePerformedElectricalWork"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="@+id/tvElectricalEquipmentDetail"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="@+id/inputNamePerformedElectricalWork"
+                app:layout_constraintTop_toBottomOf="@+id/inputNamePerformedElectricalWork" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvNamePerformedElectricalWorkInstruction"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/issue_in_accordance_s28"
+                app:layout_constraintStart_toStartOf="@+id/viewNamePerformedElectricalWork"
+                android:layout_marginStart="@dimen/_12sdp"
+                app:layout_constraintTop_toBottomOf="@+id/viewNamePerformedElectricalWork"
+                app:layout_constraintWidth_percent="0.27" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvSignature"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/signature"
+                android:layout_marginTop="@dimen/_12sdp"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@+id/tvNamePerformedElectricalWorkInstruction"
+                />
+
+
+            <View
+                android:id="@+id/viewSignature"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_3sdp"
+                android:background="@color/black"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintWidth_percent="0.4"
+                android:layout_marginStart="@dimen/_5sdp"
+                app:layout_constraintStart_toEndOf="@+id/tvSignature"
+                app:layout_constraintTop_toBottomOf="@+id/tvSignature" />
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/imgSignature"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_14sdp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_signature"
+                android:onClick="@{(v)-> clickListener.onClick(v)}"
+                app:layout_constraintBottom_toTopOf="@+id/viewSignature"
+                app:layout_constraintStart_toEndOf="@+id/viewSignature"
+                android:layout_marginStart="@dimen/_minus15sdp"
+                />
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/img_sign"
+                android:layout_width="0dp"
+                loadFilePreview="@{signature}"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toTopOf="@+id/viewSignature"
+                app:layout_constraintEnd_toStartOf="@+id/imgSignature"
+                app:layout_constraintStart_toEndOf="@+id/tvSignature"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginHorizontal="@dimen/_10sdp"
+                android:scaleType="fitCenter"
+                app:layout_constraintTop_toBottomOf="@+id/tvNamePerformedElectricalWorkInstruction"
+                tools:srcCompat="@tools:sample/avatars" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvCurrentDate"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:text="@string/date"
+                app:layout_constraintBottom_toBottomOf="@+id/imgSignature"
+                app:layout_constraintStart_toEndOf="@+id/imgSignature"
+                app:layout_constraintTop_toTopOf="@+id/imgSignature"
+                 />
+
+
+            <include
+                android:id="@+id/inputInstallationDate"
+                style="@style/Text_Normal_9sp"
+                layout="@layout/custom_textview"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_16sdp"
+                android:onClick="@{(v)-> clickListener.onClick(v)}"
+                android:layout_marginStart="@dimen/_8sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/tvCurrentDate"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tvCurrentDate"
+                app:layout_constraintTop_toTopOf="@+id/tvCurrentDate" />
+
+            <View
+                android:id="@+id/view_InstallationDate"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:layout_marginVertical="@dimen/_2sdp"
+                android:background="@color/black"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/inputInstallationDate"
+                app:layout_constraintTop_toBottomOf="@+id/inputInstallationDate" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvVersion"
+                style="@style/Title_Text_Semi_Bold_8sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:text="@string/v4_12_2013"
+                android:layout_marginVertical="@dimen/_10sdp"
+                app:layout_constraintBottom_toBottomOf="@+id/tvNote"
+                app:layout_constraintEnd_toEndOf="@+id/view_InstallationDate"
+                app:layout_constraintTop_toTopOf="@+id/tvNote" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvNote"
+                style="@style/Text_Normal_5sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/indicates_a_mandatory_field"
+                android:textStyle="bold"
+                android:layout_marginVertical="@dimen/_10sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tv_certificate"
+                app:layout_constraintTop_toBottomOf="@id/viewSignature"
+                />
+            </com.au.formpanda.custemviews.CustomConstraintLayout>
+        </com.au.formpanda.custemviews.CustomScrollView>
+
+        <include
+            android:id="@+id/layout_buttons"
+            layout="@layout/layout_action_buttons"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_3sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:layout_constraintWidth_percent="0.85" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

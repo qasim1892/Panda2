@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="SignaturePad">
+        <attr name="penMinWidth" format="dimension" />
+        <attr name="penMaxWidth" format="dimension" />
+        <attr name="penColor" format="color" />
+        <attr name="velocityFilterWeight" format="float" />
+        <attr name="clearOnDoubleClick" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="LoadingView">
+        <attr name="loader_first_color" format="color" />
+        <attr name="loader_second_color" format="color" />
+        <attr name="loader_third_color" format="color" />
+        <attr name="loader_duration" format="integer" />
+        <attr name="loader_start_angle" format="integer" />
+        <attr name="loader_stroke_width" format="integer|dimension" />
+        <attr name="loader_rate_first_round" format="float" />
+    </declare-styleable>
+    <declare-styleable name="OTPTextView">
+        <attr name="android:textColor" />
+        <attr name="otp" format="string" />
+        <attr name="hide_otp" format="boolean" />
+        <attr name="hide_otp_drawable" format="reference" />
+        <attr name="length" format="integer" />
+        <attr name="width" format="dimension" />
+        <attr name="height" format="dimension" />
+        <attr name="box_margin" format="dimension" />
+        <attr name="box_margin_left" format="dimension" />
+        <attr name="box_margin_right" format="dimension" />
+        <attr name="box_margin_top" format="dimension" />
+        <attr name="box_margin_bottom" format="dimension" />
+        <attr name="bar_height" format="dimension" />
+        <attr name="bar_enabled" format="boolean" />
+        <attr name="otp_box_background" format="reference" />
+        <attr name="otp_box_background_active" format="reference" />
+        <attr name="otp_box_background_inactive" format="reference" />
+        <attr name="otp_box_background_success" format="reference" />
+        <attr name="otp_box_background_error" format="reference" />
+        <attr name="bar_margin" format="dimension" />
+        <attr name="bar_margin_bottom" format="dimension" />
+        <attr name="bar_margin_right" format="dimension" />
+        <attr name="bar_margin_left" format="dimension" />
+        <attr name="bar_margin_top" format="dimension" />
+        <attr name="otp_text_size" format="dimension" />
+        <attr name="bar_active_color" format="color" />
+        <attr name="bar_inactive_color" format="color" />
+        <attr name="bar_error_color" format="color" />
+        <attr name="bar_success_color" format="color" />
+        <attr name="text_typeface" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="RoundedProgressBar">
+        <attr name="rpbProgress" format="integer" />
+
+        <attr name="rpbProgressColor" format="reference|color" />
+        <attr name="rpbBackgroundColor" format="reference|color" />
+        <attr name="rpbProgressTextColor" format="reference|color" />
+        <attr name="rpbBackgroundTextColor" format="reference|color" />
+
+        <attr name="rpbCornerRadius" format="dimension" />
+        <attr name="rpbCornerRadiusTopLeft" format="dimension" />
+        <attr name="rpbCornerRadiusTopRight" format="dimension" />
+        <attr name="rpbCornerRadiusBottomRight" format="dimension" />
+        <attr name="rpbCornerRadiusBottomLeft" format="dimension" />
+
+        <attr name="rpbTextSize" format="dimension" />
+        <attr name="rpbTextPadding" format="dimension" />
+        <attr name="rpbCustomFontPath" format="string" />
+        <attr name="rpbAnimationLength" format="integer" />
+
+        <attr name="rpbShowProgressText" format="boolean" />
+        <attr name="rpbIsRadiusRestricted" format="boolean" />
+    </declare-styleable>
+
+
+</resources>

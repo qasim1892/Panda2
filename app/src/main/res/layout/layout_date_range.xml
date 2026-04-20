@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2024.
+  -->
+<layout xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+
+        <variable
+            name="fromDate"
+            type="String" />
+
+        <variable
+            name="toDate"
+            type="String" />
+    </data>
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_range"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_2sdp">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_fromDate"
+            style="@style/Title_Text_Semi_Bold_8sp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:gravity="center"
+            android:hint="@string/from"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:text="@{fromDate}"
+            android:textColor="@color/primary"
+            tools:text="20/11/2024" />
+
+        <View
+            android:layout_width="@dimen/_1sdp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:background="@color/grey_d1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_toDate"
+            style="@style/Title_Text_Semi_Bold_8sp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="@dimen/_20sdp"
+            android:gravity="center"
+            android:hint="@string/to"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:text="@{toDate}"
+            android:textColor="@color/primary"
+            tools:text="22/11/2024" />
+    </LinearLayout>
+</layout>

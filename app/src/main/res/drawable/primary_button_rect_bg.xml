@@ -1,0 +1,11 @@
+<!-- res/drawable/rounded_shape.xml -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/image_background">
+
+    <item>
+        <shape>
+            <solid android:color="@color/primary" /> <!-- Set the background color -->
+            <corners android:radius="@dimen/_8sdp" />
+        </shape>
+    </item>
+</ripple>

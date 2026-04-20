@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_20sdp"
+    android:layoutDirection="ltr"
+    android:backgroundTint="@color/white_light_dark"
+    android:background="@drawable/dialog_bg"
+    android:padding="@dimen/_10sdp">
+
+    <ImageView
+        android:id="@+id/img_loc"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="@dimen/_20sdp"
+        android:layout_marginHorizontal="@dimen/_5sdp"
+        android:contentDescription="@string/location_icon"
+        android:src="@drawable/ic_location_new"
+        android:text="@string/about_location"
+        android:visibility="visible"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/black_light_dark" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/text_description"
+        style="@style/Text_Normal_12sp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_5sdp"
+        android:textColor="@color/black_light_dark"
+        android:visibility="visible"
+        android:textSize="@dimen/_13ssp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_loc"
+        app:layout_constraintTop_toTopOf="@+id/img_loc"
+        tools:text="@string/about_location_desc" />
+
+
+    <com.au.formpanda.custemviews.CustomTextView
+        android:id="@+id/text_understood"
+        style="@style/Title_Text_Bold_12sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:gravity="center_horizontal"
+        android:padding="@dimen/_5sdp"
+        android:text="@string/agree_barcode"
+        android:textAllCaps="true"
+        android:textColor="@color/black_light_dark"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintTop_toBottomOf="@+id/text_description" />
+
+    <com.au.formpanda.custemviews.CustomTextView
+        android:id="@+id/text_cancel"
+        style="@style/Title_Text_Semi_Bold_10sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_16sdp"
+        android:gravity="center_horizontal"
+        android:padding="@dimen/_5sdp"
+        android:text="@string/cancel"
+        android:textAllCaps="true"
+        android:visibility="gone"
+        android:textColor="@color/primary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/text_understood"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintTop_toBottomOf="@+id/text_description" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

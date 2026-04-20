@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) Qasim Abbasi 2023.
+  -->
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners
+                android:bottomLeftRadius="@dimen/_3sdp"
+                android:bottomRightRadius="0dp"
+                android:topLeftRadius="@dimen/_3sdp"
+                android:topRightRadius="0dp" />
+        </shape>
+    </item>
+
+</layer-list>

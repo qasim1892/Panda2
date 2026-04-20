@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_5sdp">
+
+        <!-- Left line -->
+        <View
+            android:id="@+id/line_left"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:background="#B0B4B6"
+            app:layout_constraintBottom_toBottomOf="@+id/tvText"
+            app:layout_constraintEnd_toStartOf="@+id/tvText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvText" />
+
+        <!-- Center Text -->
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvText"
+            style="@style/Text_Normal_10sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/or"
+            android:textColor="@color/grey_6c"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/line_right"
+            app:layout_constraintStart_toEndOf="@+id/line_left"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Right line -->
+        <View
+            android:id="@+id/line_right"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:background="#B0B4B6"
+            app:layout_constraintBottom_toBottomOf="@+id/tvText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/tvText"
+            app:layout_constraintTop_toTopOf="@+id/tvText" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2024 Qasim Abbasi
+  -->
+<layout>
+<androidx.appcompat.widget.AppCompatEditText
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/edittext_ces"
+    style="@style/Text_Normal_9sp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/custom_field_bg"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_gravity="start"
+    android:imeOptions="actionDone"
+    android:paddingHorizontal="@dimen/_3sdp"
+    app:layout_constraintHorizontal_bias="0.9"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@id/imgBack"
+    app:layout_constraintWidth_percent="0.3" />
+</layout>
+

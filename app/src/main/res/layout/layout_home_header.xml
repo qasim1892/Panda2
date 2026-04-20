@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2023 Qasim Abbasi
+  -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+
+        <variable
+            name="profile_placeholder"
+            type="int" />
+
+        <variable
+            name="profileImage"
+            type="String" />
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/main_toolbar_bg"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingTop="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.6">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/imgMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/image_menu"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:src="@drawable/ic_menu"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_logo"
+            android:layout_width="@dimen/_70sdp"
+            android:layout_height="@dimen/_50sdp"
+            android:src="@drawable/form_panda_white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_notification"
+            style="@style/Title_Text_Bold_8sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_minus4sdp"
+            android:background="@drawable/ic_notification_bg"
+            android:elevation="@dimen/_5sdp"
+            android:gravity="center_vertical|center_horizontal"
+            android:paddingHorizontal="@dimen/_3sdp"
+            android:paddingVertical="0dp"
+            android:text="@string/_0"
+            android:textColor="@color/white_light_dark"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="@id/imgNotification"
+            app:layout_constraintStart_toStartOf="@id/imgNotification"
+            app:layout_constraintTop_toTopOf="@id/imgNotification" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/imgNotification"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:background="@android:color/transparent"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:src="@drawable/notification_icon"
+            app:layout_constraintBottom_toBottomOf="@+id/imgMenu"
+            app:layout_constraintEnd_toStartOf="@+id/imgProfile"
+            app:layout_constraintTop_toTopOf="@+id/imgMenu"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/imgProfile"
+            loadFilePreview="@{profileImage}"
+            android:layout_width="@dimen/_45sdp"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:elevation="@dimen/_10sdp"
+            android:onClick="@{(v)->clickListener.onClick(v)}"
+            android:outlineProvider="paddedBounds"
+            android:padding="@dimen/_2sdp"
+            app:civ_border_width="@dimen/_1sdp"
+            app:layout_constraintBottom_toBottomOf="@+id/imgNotification"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/imgNotification"
+            app:placeholder="@{profile_placeholder}"
+            tools:background="@drawable/profile_bg" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img_Verify"
+            android:layout_width="@dimen/_12sdp"
+            android:layout_height="@dimen/_12sdp"
+            android:layout_marginStart="@dimen/_minus15sdp"
+            android:background="@drawable/ic_verify_bg"
+            android:elevation="@dimen/_10sdp"
+            android:padding="@dimen/_2sdp"
+            app:layout_constraintBottom_toBottomOf="@id/imgProfile"
+            app:layout_constraintStart_toEndOf="@id/imgProfile"
+            tools:src="@drawable/ic_tick" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

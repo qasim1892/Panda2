@@ -1,0 +1,11 @@
+**/*/res/values/secrets.xml
+*.iml
+local.properties
+.idea/
+.gradle/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+

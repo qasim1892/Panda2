@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="clickListener"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+
+        <variable
+            name="adapter"
+            type="com.au.formpanda.feature.signup.ui.adapter.PlaceAdapter" />
+
+        <variable
+            name="onClickItems"
+            type="com.au.formpanda.interfaces.OnClickListener" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/llUserFields"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical"
+        android:layoutDirection="ltr"
+        android:visibility="visible">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/Text_Normal_12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:text="@string/email_address"
+            android:textColor="@color/primary" />
+
+        <RelativeLayout
+            android:id="@+id/rlEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:background="@drawable/signin_fields_background"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etEmail"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="0dp"
+                android:layout_toStartOf="@+id/btnSendCodeOnEmail"
+                android:background="@null"
+                android:ellipsize="end"
+                android:hint="@string/add_email"
+                android:imeOptions="actionDone"
+                android:inputType="textEmailAddress"
+                android:maxLines="1"
+                android:padding="@dimen/_5sdp"
+                android:textColor="@color/primary"
+                android:textColorHint="@color/grey_b5"
+                tools:text="abcdkdskdkfdfkf l;dsfkdfk ;sdkf ;ksdfk ksdfk ;ksdf;kjadsf ksf; " />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivVerifiedTickEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_verified_tick"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSendCodeOnEmail"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="@dimen/_65sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_margin="@dimen/_3sdp"
+                android:background="@drawable/ic_filled_button_bg"
+                android:backgroundTint="@color/primary"
+                android:contentDescription="@string/send_otp_on_email_address"
+                android:onClick="@{(v) ->clickListener.onClick(v)}"
+                android:paddingStart="@dimen/_10sdp"
+                android:paddingEnd="@dimen/_10sdp"
+                android:text="@string/send_code"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:visibility="visible" />
+        </RelativeLayout>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvMobileNumber"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="@string/mobile_number"
+            android:textColor="@color/primary" />
+
+        <RelativeLayout
+            android:id="@+id/rlNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:background="@drawable/signin_fields_background"
+            android:gravity="center_vertical">
+
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/spinnerCountryCode"
+                android:layout_width="@dimen/_70sdp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/code_spinner_background"
+                android:clickable="false"
+                android:enabled="false"
+                tools:listitem="@layout/signup_spinner_item" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etPhoneNumber"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_2sdp"
+                android:paddingHorizontal="@dimen/_2sdp"
+                android:layout_centerVertical="true"
+                android:layout_toStartOf="@+id/btnSendCodeOnNumber"
+                android:layout_toEndOf="@id/spinnerCountryCode"
+                android:background="@null"
+                android:enabled="false"
+                android:hint="@string/add_mobile_number"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:maxLength="9"
+                android:maxLines="1"
+                android:paddingVertical="@dimen/_5sdp"
+                android:textColor="@color/primary"
+                android:textColorHint="@color/grey_b5" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivVerifiedTickNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_verified_tick"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSendCodeOnNumber"
+                style="@style/Text_Normal_9sp"
+                android:layout_width="@dimen/_65sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_margin="@dimen/_3sdp"
+                android:background="@drawable/ic_filled_button_bg"
+                android:backgroundTint="@color/primary"
+                android:contentDescription="@string/send_otp_on_phone_number"
+                android:onClick="@{(v) ->clickListener.onClick(v)}"
+                android:paddingStart="@dimen/_10sdp"
+                android:paddingEnd="@dimen/_10sdp"
+                android:text="@string/send_code"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:visibility="visible"
+                tools:visibility="visible" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/first_name_signup"
+                    android:textColor="@color/primary" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etFirstName"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:background="@drawable/signin_fields_background"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:hint="@string/first_name_hint"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:maxLength="100"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="@dimen/_10sdp"
+                android:layout_height="match_parent" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/last_name_signup"
+                    android:textColor="@color/primary" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etLastName"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:background="@drawable/signin_fields_background"
+                    android:clickable="false"
+                    android:enabled="false"
+                    android:hint="@string/last_name_hint"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:maxLength="100"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvPassword"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:text="@string/password_title"
+            android:textColor="@color/primary" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/TextFieldPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            app:endIconMode="password_toggle"
+            app:errorIconDrawable="@null"
+            app:hintEnabled="false"
+            app:passwordToggleDrawable="@drawable/password_toggle">
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etPassword"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/signin_fields_background"
+                android:hint="@string/must_be_at_least_8_characters"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="textPassword"
+                android:maxLength="20"
+                android:maxLines="1"
+                android:padding="@dimen/_10sdp"
+                android:textColor="@color/primary"
+                android:textColorHint="@color/grey_b5" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvConfirmPassword"
+            style="@style/Text_Normal_12sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:text="@string/confirm_password_title"
+            android:textColor="@color/primary" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/TextFieldConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_5sdp"
+            app:endIconMode="password_toggle"
+            app:errorIconDrawable="@null"
+            app:hintEnabled="false"
+            app:passwordToggleDrawable="@drawable/password_toggle">
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etConfirmPassword"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/signin_fields_background"
+                android:hint="@string/must_be_at_least_8_characters"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="textPassword"
+                android:maxLength="20"
+                android:maxLines="1"
+                android:padding="@dimen/_10sdp"
+                android:textColor="@color/primary"
+                android:textColorHint="@color/grey_b5" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llAddressFields"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/address"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/TextFieldLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:backgroundTint="@color/grey_4a4a"
+                android:enabled="false"
+                android:onClick="@{(v) ->clickListener.onClick(v)}"
+                app:endIconDrawable="@drawable/ic_location_wide"
+                app:endIconMode="custom"
+                app:endIconTint="@color/primary"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etLocation"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:hint="@string/add_address"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:onClick="@{(v) ->clickListener.onClick(v)}"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview_loc"
+                setLinearVerticalAdapter="@{adapter}"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_250sdp"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:background="@drawable/search_address_bg"
+                android:elevation="@dimen/_10sdp"
+                tools:listitem="@layout/layout_search_places"
+                tools:visibility="gone" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_unitType"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/unit_type"
+                android:textColor="@color/primary" />
+
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/spinnerUnitType"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/spinner_background"
+                android:textColor="@color/primary"
+                tools:listitem="@layout/signup_spinner_item" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_unitNum"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:paddingStart="0dp"
+                android:paddingEnd="@dimen/_2sdp"
+                android:text="@string/unit_no"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/TextFieldUnitNum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:enabled="false"
+                app:endIconMode="custom"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etUnitNum"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:hint="@string/add_unit_num"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tv_streetNum"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/street_address"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/TextFieldStreetNum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:enabled="false"
+                app:endIconMode="custom"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etStreetNum"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:hint="@string/add_street_num"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/str_name"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/TextFieldStreetName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="@dimen/_5sdp"
+                android:enabled="false"
+                app:endIconMode="custom"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etStreetName"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:hint="@string/add_street_name"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/street_type"
+                android:textColor="@color/primary" />
+
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/spinnerStreetType"
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/spinner_background"
+                android:clickable="false"
+                android:focusable="false"
+                android:saveEnabled="false"
+                tools:listitem="@layout/signup_spinner_item" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/town"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputLayoutTown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                app:endIconMode="custom"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etTown"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:enabled="true"
+                    android:hint="@string/add_town"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/ad_state"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputLayoutState"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                app:endIconMode="custom"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etState"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:clickable="false"
+                    android:hint="@string/add_state"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/post_code_title"
+                android:textColor="@color/primary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputLayoutPostCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                app:endIconMode="custom"
+                app:errorIconDrawable="@null"
+                app:hintEnabled="false">
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/etPostCode"
+                    style="@style/Text_Normal_12sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/signin_fields_background"
+                    android:clickable="false"
+                    android:enabled="true"
+                    android:hint="@string/please_enter_post_code"
+                    android:imeOptions="actionDone"
+                    android:inputType="text"
+                    android:maxLines="2"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/primary"
+                    android:textColorHint="@color/grey_b5" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/Text_Normal_12sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:text="@string/account_type"
+                android:textColor="@color/primary" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <CheckBox
+                        android:id="@+id/checkBoxPVD"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/checkbox_custom_design"
+                        android:button="@null"
+                        android:checked="true"
+                        android:contentDescription="@string/pvd_job_checkbox"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/Text_Normal_12sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/_3sdp"
+                        android:text="@string/photovoltaic"
+                        android:textColor="@color/primary" />
+
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="@dimen/_5sdp"
+                    android:layout_height="match_parent" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <CheckBox
+                        android:id="@+id/checkBoxSWH"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/checkbox_custom_design"
+                        android:button="@null"
+                        android:checked="true"
+                        android:contentDescription="@string/swh_job_checkbox"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/Text_Normal_12sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/_3sdp"
+                        android:text="@string/solar_water_heater"
+                        android:textColor="@color/primary" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </LinearLayout>
+</layout>
